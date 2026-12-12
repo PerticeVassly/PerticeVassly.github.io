@@ -27,7 +27,7 @@
 <meta property="og:description" content="命题 我们基于最基本的真假的概念定义了命题。为了避免自然语言的模糊和歧义我们定义了形式语言这样一种形式,即满足一定规则的符号的组合, 同过定义一个翻译的“规则”,我们实现了形式语言到自然语言的转换 其基本符号包括合取, 析取, 命题符号等等, 这些符号的组合,我们称之为表达式, 进一步地,我们只关注这些组合(符号串)中规则正确的部分,称之为合式公式,即通过对命题符号有限次运用构造公式 但是合式公式">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2026-11-12T03:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-03T21:33:51.146Z">
+<meta property="article:modified_time" content="2026-12-12T07:00:43.638Z">
 <meta property="article:author" content="eqsun">
 <meta property="article:tag" content="math-logic">
 <meta name="twitter:card" content="summary_large_image">
@@ -326,7 +326,7 @@
       <span class="post-meta mr-2">
         <i class="iconfont icon-chart"></i>
         
-          10k 字
+          14k 字
         
       </span>
     
@@ -337,7 +337,7 @@
         
         
         
-          86 分钟
+          118 分钟
         
       </span>
     
@@ -663,7 +663,141 @@ $$</span><br /></p>
 </ol>
 <p>可满足说明是和谐的, 因为如果不和谐, 根据可靠性定理则说明存在 <span class="math inline"><em>s</em></span> 和 <span class="math inline"><em>A</em></span> 使得 <span class="math inline"><em>ϕ</em></span> 和 <span class="math inline">¬<em>ϕ</em></span> 同时成立那么 <span class="math inline"><em>Γ</em></span> 整体也是和谐的, 因为演绎是有限的, 如果不和谐, 说明出现了一个子集其不和谐, 即不可满足 (好复杂555)</p>
 <h1 id="理论的模型">理论的模型</h1>
-<p>如果一个句子集合 <span class="math inline">∑</span> 有任意大的基数的有限模型, 那么就有一个无限模型</p>
+<p><strong>如果一个句子集合 <span class="math inline">∑</span> 有任意大的基数的有限模型, 那么就有一个无限模型</strong></p>
+<p>我们在原始句子集合中加入 <span class="math inline"><em>λ</em><sub><em>k</em></sub></span> “至少存在k个对象”这样的表述得到的新的句子集合的任意子集都有模型, 那根据紧致性定理, 整体也有一个模型, 那模型一定是无限的, 因为任意的k, 至少存在k个对象都是满足的</p>
+<p><strong>对于给定的语言, 所有有限结构的类不是 <span class="math inline"><em>E</em><em>C</em><sub><em>Δ</em></sub></span>, 所有无限结构的类不是 <span class="math inline"><em>E</em><em>C</em></span></strong></p>
+<p>这里的 <span class="math inline"><em>E</em><em>C</em><sub><em>Δ</em></sub></span> 指能用一个句子集表示的结构, <span class="math inline"><em>E</em><em>C</em></span> 指能用一个合式公式表达的结构</p>
+<p>前者可以直接用之前的定理解决如果是 <span class="math inline"><em>E</em><em>C</em><sub><em>Δ</em></sub></span> 其满足一个句子集合有任意大的基数的有限模型, 则其含有无限模型, 矛盾. 对于后者若无限结构的类是 <span class="math inline"><em>E</em><em>C</em></span>, 即 <span class="math inline"><em>k</em> = <em>M</em><em>o</em><em>d</em>(<em>ϕ</em>)</span>, 则有限结构的类为 <span class="math inline"><em>k</em>′ = <em>M</em><em>o</em><em>d</em>(¬<em>ϕ</em>)</span>, 但是有限结构的类连 <span class="math inline"><em>E</em><em>C</em><sub><em>Δ</em></sub></span> 都不是, 出现矛盾</p>
+<p><strong>洛文海-斯科伦定理</strong></p>
+<p><strong>(a) <span class="math inline"><em>Γ</em></span> 是可数语言中的可满足的公式集合, 那么 <span class="math inline"><em>Γ</em></span> 在某个可数结构中是可满足的</strong></p>
+<p><strong>(b) 设 <span class="math inline">∑</span> 是可数语言中的句子集, 如果 <span class="math inline">∑</span> 有任意的模型, 那么它有可数模型</strong></p>
+<p>两种表述没有太多的差别</p>
+<p>证明很简单, <span class="math inline"><em>Γ</em></span> 是和谐的, 然后由完备性定理, <span class="math inline"><em>Γ</em></span> 可以被可数结构满足</p>
+<p>结构 <span class="math inline"><em>A</em></span> 的理论, 即 <span class="math inline"><em>T</em><em>h</em><em>A</em></span> 是 <span class="math inline"><em>A</em></span> 中为真的所有的句子的集合</p>
+<p><strong>对于可数语言的任意结构, 存在可数的初等等价结构 <span class="math inline"><em>B</em></span>, 如果 <span class="math inline"><em>B</em></span> 是 <span class="math inline"><em>T</em><em>h</em><em>A</em></span> 的模型, 则 <span class="math inline"><em>A</em> ≡ <em>B</em></span></strong></p>
+<p><span class="math inline">⊨<sub><em>A</em></sub><em>σ</em> ⇒ <em>σ</em> ∈ <em>T</em><em>h</em><em>A</em> ⇒ ⊨<sub><em>B</em></sub><em>s</em><em>i</em><em>g</em><em>m</em><em>a</em></span></p>
+<p><strong>洛文海-斯科伦定理</strong></p>
+<p><strong>(a) 设 <span class="math inline"><em>Γ</em></span> 是基数为 <span class="math inline"><em>λ</em></span> 的语言中可满足的公式集合, 那么 <span class="math inline"><em>Γ</em></span> 在某个基数小于 <span class="math inline"><em>λ</em></span> 的结构中是可满足</strong></p>
+<p><strong>(b) 设 <span class="math inline">∑</span> 是基数为 <span class="math inline"><em>λ</em></span> 的语言中的句子集合, 如果 <span class="math inline">∑</span> 有任意模型, 那么它有基数小于等于 <span class="math inline"><em>λ</em></span> 的模型</strong></p>
+<p><strong>LST定理</strong></p>
+<p><strong>设 <span class="math inline"><em>Γ</em></span> 是基数为 <span class="math inline"><em>λ</em></span> 的语言中可满足的公式集合, 且假定其在某个无限结构中是可满足的, 那么对每个基数 <span class="math inline"><em>k</em> &gt;  = <em>λ</em></span> 存在基数为 <span class="math inline"><em>k</em></span> 的结构, 在其中 <span class="math inline"><em>Γ</em></span> 是可满足的</strong></p>
+<p>对于原始语言扩展加入基数为 <span class="math inline"><em>k</em></span> 的新的常数符号集合 <span class="math inline"><em>C</em></span></p>
+<p><span class="math inline">$\sum = {c_1 \not \eq c_2 | c_1, c_2 是 C 的不同元素}$</span> 将其加入 <span class="math inline"><em>Γ</em></span> 中</p>
+<p>对于 <span class="math inline"><em>Γ</em> ∪ ∑</span> 其任意有限子集合都是可满足的, 所以整体也是可满足的, 对于新的语言其基数依然为 <span class="math inline"><em>k</em></span>, 则其在某个基数小于等于 <span class="math inline"><em>k</em></span> 的结构 <span class="math inline"><em>B</em></span> 中是可满足的, 但是想要满足 <span class="math inline">∑</span> 这个结构的基数至少是 <span class="math inline"><em>k</em></span> (因为各不相同嘛) 得证</p>
+<p>**(a) 设, 如果 有某个无限模型, 那么 *</p>
+<p><strong>(b) 设 <span class="math inline"><em>A</em></span> 是可数语言中的无限结构, 对于任意无穷基数 <span class="math inline"><em>λ</em></span>, 存在基数为 <span class="math inline"><em>λ</em></span> 的结构 <span class="math inline"><em>B</em></span> 是的 <span class="math inline"><em>A</em> ≡ <em>B</em></span></strong></p>
+<p>证明都比较显然</p>
+<p>理论定义为逻辑蕴含意义下封闭的句子的集合, T是一个理论当且仅当T是一些句子的集合, 该集合是的语言中的任意句子 <span class="math inline"><em>σ</em></span> 有 <span class="math inline"><em>T</em> ⊨ <em>σ</em> ⇒  ∈ <em>T</em></span></p>
+<p>对于语言的结构类 <span class="math inline"><em>K</em></span>, 其理论为 <span class="math inline"><em>T</em><em>h</em><em>K</em></span></p>
+<p><span class="math inline"><em>T</em><em>h</em><em>K</em> = {<em>σ</em>|<em>σ</em><em>在</em><em>K</em><em>的</em><em>每</em><em>个</em><em>元</em><em>素</em><em>中</em><em>都</em><em>是</em><em>真</em><em>的</em>}</span></p>
+<p>由上述定义 <span class="math inline"><em>T</em><em>h</em><em>K</em></span> 是一个理论, <span class="math inline"><em>T</em> = <em>T</em><em>h</em><em>K</em></span> 若 <span class="math inline"><em>T</em> ⊨ <em>σ</em></span>, <span class="math inline"><em>T</em></span>中每个模型也都满足<span class="math inline"><em>σ</em></span>, 即其在 <span class="math inline"><em>K</em></span> 中每个结构都是真的</p>
+<p>这里模型和结构是一个很相似但是不同的概念, 模型是相对句子而言的, 是满足的句子的结构, 而结构是一个独立的, 定义形式语言映射关系的东西.</p>
+<p>一个理论T称之为完备的当且精当对于每个句子 <span class="math inline"><em>σ</em></span>, 要么 <span class="math inline"><em>σ</em> ∈ <em>T</em></span> 要么 <span class="math inline"><em>σ</em> ∉ <em>T</em></span></p>
+<p><span class="math inline"><em>T</em><em>h</em><em>K</em></span> 总是一个完备的理论, 因为你已经规定了这是“所有”</p>
+<p>我们将 <span class="math inline"><em>T</em><em>h</em><em>M</em><em>o</em><em>d</em>∑</span> 是 <span class="math inline">∑</span> 的所有模型中都是真的的所有句子的集合, 记为 <span class="math inline"><em>C</em><em>n</em>∑</span>, 这实际上就是逻辑蕴含的所有的句子的集合, 因为你定义了“所有的模型”</p>
+<p>一个句子集合 <span class="math inline"><em>T</em></span> 是一个理论当且仅当 <span class="math inline"><em>T</em> = <em>C</em><em>n</em><em>T</em></span></p>
+<p>理论 <span class="math inline"><em>T</em></span> 是有限可公理化的当且仅当对于某个有限句子集合 <span class="math inline">∑</span> 使得 <span class="math inline"><em>T</em> = <em>C</em><em>n</em>∑</span></p>
+<p>理论 <span class="math inline"><em>T</em></span> 是有限可公理化的当且仅当对于某个有限句子集合 <span class="math inline">∑</span>, 使得 <span class="math inline"><em>T</em> = <em>C</em><em>n</em>∑</span></p>
+<p>如果 <span class="math inline"><em>C</em><em>n</em>∑</span> 是有限可公理化的, 那么存在有限的 <span class="math inline">∑<sub>0</sub> ⊆ ∑</span> 是的 <span class="math inline"><em>C</em><em>n</em>∑<sub>0</sub> = <em>C</em><em>n</em>∑</span></p>
+<p>在合理的语言中一个公理化的理论是能行可枚举的</p>
+<p>在合理的语言中完备的可公理化的理论是可判定的</p>
+<p>前束范式是将公式中的两次符号全部移到其他符号的左边</p>
+<p>可是使用一些量词操作规则达成这个效果</p>
+<p><strong><span class="math inline"><em>A</em> ⊆ <em>T</em><em>h</em><em>N</em></span> 是 <span class="math inline"><em>N</em></span> 中取值为真的句子集合, 且 <span class="math inline"><em>A</em></span> 歌德尔数集合是一个在 <span class="math inline"><em>N</em></span> 中可定义的集合, 则我们可以找到一个 <span class="math inline"><em>N</em></span> 中为真的句子 <span class="math inline"><em>σ</em></span>, 但是<span class="math inline"><em>σ</em></span> 不能由 <span class="math inline"><em>A</em></span> 推出</strong></p>
+<p>取一个句子 <span class="math inline"><em>σ</em></span> 表示 <span class="math inline"><em>σ</em></span> 本身不是 <span class="math inline"><em>A</em></span> 的定理, 如果 <span class="math inline"><em>A</em> ⊨ <em>σ</em></span>, 那么 <span class="math inline"><em>σ</em></span> 是假的, 但是 <span class="math inline"><em>A</em></span> 是一个取值为真的句子集, 如果能够演绎推出则 <span class="math inline"><em>σ</em></span> 应该为真, 因此 <span class="math inline"><em>σ</em></span> 是取值为真的句子, 但是 <span class="math inline">$A \not \models \sigma$</span></p>
+<p><span class="math inline"><em>R</em>(<em>a</em>, <em>b</em>, <em>c</em>)</span>, <span class="math inline"><em>a</em></span> 是某个公式 <span class="math inline"><em>α</em></span> 的歌德尔数, <span class="math inline"><em>c</em></span> 是从 <span class="math inline"><em>A</em></span> 到 <span class="math inline"><em>α</em>(<em>S</em><sup><em>b</em></sup>0)</span>(即把第一个参数中的公式的第一个变量替换为 <span class="math inline"><em>b̄</em></span>)的推理的歌德尔数</p>
+<p>的 <span class="math inline"><em>A</em></span> 出发的某个推理 <span class="math inline"><em>G</em></span> 的值</p>
+<p>由于歌德尔数在 <span class="math inline"><em>N</em></span> 中可定义, 因此 <span class="math inline"><em>R</em></span> 可定义为 <span class="math inline"><em>ρ</em>(<em>v</em><sub>1</sub>, <em>v</em><sub>2</sub>, <em>v</em><sub>3</sub>)</span></p>
+<p><span class="math inline"><em>q</em></span> 为 <span class="math inline">∀<em>v</em><sub>3</sub>¬<em>ρ</em>(<em>v</em><sub>1</sub>, <em>v</em><sub>1</sub>, <em>v</em>3)</span> 的歌德尔数</p>
+<p><span class="math inline"><em>σ</em></span> 为 <span class="math inline">∀<em>v</em><sub>3</sub>¬<em>ρ</em>(<em>S</em><sup><em>q</em></sup>0, <em>S</em><sup><em>q</em></sup>0, <em>v</em>3)</span></p>
+<p>我们发现如果第一个和第二个自由变量相同, 这个式子就变成了, 从 <span class="math inline"><em>A</em></span> 推论推理到自身, 其对应的推理的歌德数为 <span class="math inline"><em>v</em><sub>3</sub></span>, 这非常巧妙, 因为相当于同时修改了推理前和推理后的公式</p>
+<p><span class="math inline"><em>σ</em></span> 的意思就是不存在这样一个从 <span class="math inline"><em>A</em></span> 到 <span class="math inline"><em>σ</em></span> 的推理</p>
+<p>那么接下來我们尝试证明 <span class="math inline"><em>q</em></span> 对应的式子为真就行了, 假设为 <span class="math inline"><em>σ</em></span> 为假, 存在这个推论</p>
+<p><span class="math inline">(<em>q</em>, <em>q</em>, <em>k</em>) ∈ <em>R</em></span></p>
+<p><span class="math inline"> ⊨ ¬<em>ρ</em>(<em>S</em><sup><em>q</em></sup>0, <em>S</em><sup><em>q</em></sup>0, <em>S</em><sup><em>k</em></sup>0)</span></p>
+<p>完全基于演绎又有:</p>
+<p><span class="math inline"><em>σ</em> ⊢ ¬<em>ρ</em>(<em>S</em><sup><em>q</em></sup>0, <em>S</em><sup><em>q</em></sup>0, <em>S</em><sup><em>k</em></sup>0)</span></p>
+<p>所以出现矛盾, 所以 <span class="math inline"><em>σ</em></span> 为真</p>
+<p>句子的歌德尔数集在 <span class="math inline"><em>N</em></span> 中是不可以定义的, 其中 <span class="math inline"><em>t</em></span> 是在 <span class="math inline"><em>N</em></span> 中为真的句子</p>
+<p>句子在 <span class="math inline"><em>N</em></span> 中为真的歌德尔数的集合在 <span class="math inline"><em>N</em></span> 中是不可定义的</p>
+<p>若 <span class="math inline"><em>A</em></span> 和 <span class="math inline"><em>A</em>′</span> 均为 <span class="math inline"><em>A</em><sub><em>s</em></sub></span> 的模型, 且它们有相同数量的 <span class="math inline"><em>Z</em></span> 链, 则它们同构</p>
+<p>若 <span class="math inline"><em>A</em></span> 和 <span class="math inline"><em>B</em></span> 均为 <span class="math inline"><em>A</em><sub><em>s</em></sub></span> 的不可数模型且它们具有相同的基数, 则 <span class="math inline"><em>A</em></span> 和 <span class="math inline"><em>B</em></span> 同构</p>
+<p>我们称理论T是实现量词消去的, 当且仅当对于每一个公式 <span class="math inline"><em>ϕ</em></span>, 存在一个无量词公式 <span class="math inline"><em>ψ</em></span>, 是的 <span class="math inline"><em>T</em>| = (<em>ϕ</em> → <em>ψ</em>)</span></p>
+<p>其实只要保证对于 <span class="math inline">∃(<em>α</em><sub>0</sub> ∧ ... ∧ <em>α</em><sub><em>n</em></sub>)</span>, 存在无量词公式 <span class="math inline"><em>ψ</em></span> 使得 <span class="math inline"><em>T</em> ⊨ (<em>ϕ</em> → <em>ψ</em>)</span>, 则 <span class="math inline"><em>T</em></span> 实现量词消去</p>
+<p>在 <span class="math inline"><em>N</em><sub><em>s</em></sub></span> 中实现量词消去</p>
+<p>首先对于 <span class="math inline">∃(<em>a</em> ∧ <em>b</em>)</span> 其完全等价于 <span class="math inline"><em>a</em> ∧ ∃<em>b</em></span></p>
+<p>所以我们考虑含有 <span class="math inline"><em>x</em></span> 的包含等号的 <span class="math inline"><em>S</em><sup><em>m</em></sup><em>x</em> = <em>S</em><sup><em>n</em></sup><em>u</em></span></p>
+<p>如果 <span class="math inline"><em>u</em></span> 和 <span class="math inline"><em>x</em></span> 相同, 那其实可以直接判断</p>
+<p>如果不同则</p>
+<p><span class="math inline"><em>S</em><sup><em>m</em></sup><em>x</em> = <em>t</em></span></p>
+<p>由于<span class="math inline"><em>x</em></span>是非负数, 所以其等价于 <span class="math inline">$t \not= 0 \wedge ... \wedge t \not= S^{m - 1} 0$</span></p>
+<p>对于其他 <span class="math inline"><em>S</em><sup><em>k</em></sup><em>x</em> = <em>u</em></span> 的形式, 使用 <span class="math inline"><em>S</em><sup><em>k</em> + <em>m</em></sup><em>x</em> = <em>S</em><sup><em>m</em></sup><em>u</em></span> 代替</p>
+<p>最后变成 <span class="math inline"><em>S</em><sup><em>k</em></sup><em>t</em> = <em>S</em><sup><em>m</em></sup><em>u</em></span></p>
+<h2 id="数论的子理论">数论的子理论</h2>
+<p><span class="math inline"><em>T</em><em>h</em>𝔑</span> 是一个非常强的理论, 既不可判定也不可公理化</p>
+<p>接下来研究其一个子理论, <span class="math inline"><em>C</em><em>n</em><em>A</em><sub><em>E</em></sub></span></p>
+<p>A_E 公理集合</p>
+<p><span class="math inline">$\forall x Sx \not= 0$</span></p>
+<p><span class="math inline">∀<em>x</em>∀<em>y</em>(<em>S</em><em>x</em> = <em>S</em><em>y</em> → <em>x</em> = <em>y</em>)</span></p>
+<p><span class="math inline">∀<em>x</em>∀<em>y</em>(<em>x</em> &lt; <em>S</em><em>y</em> ↔︎ <em>x</em> &lt;  = <em>y</em>)</span></p>
+<p><span class="math inline">$\forall x (x \not &lt; 0)$</span></p>
+<p><span class="math inline">∀<em>x</em>∀<em>y</em>(<em>x</em> &lt; <em>y</em> ∨ <em>x</em> = <em>y</em> ∨ <em>y</em> &lt; <em>x</em>)</span></p>
+<p><span class="math inline">∀<em>x</em><em>x</em> + 0 = <em>x</em></span></p>
+<p><span class="math inline">∀<em>x</em>∀<em>y</em><em>x</em> + <em>S</em><em>y</em> = <em>S</em>(<em>x</em> + <em>y</em>)</span></p>
+<p><span class="math inline">∀<em>x</em><em>x</em> * 0 = 0</span></p>
+<p><span class="math inline">∀<em>x</em>∀<em>y</em><em>x</em> * <em>S</em><em>y</em> = <em>x</em> * <em>y</em> + <em>x</em></span></p>
+<p><span class="math inline">∀<em>x</em><em>x</em><em>E</em>0 = <em>S</em>0</span></p>
+<p><span class="math inline">∀<em>x</em>∀<em>y</em><em>x</em><em>E</em><em>S</em><em>y</em> = <em>x</em><em>E</em><em>y</em> * <em>x</em></span></p>
+<p><strong><span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ ∀<em>x</em>(<em>x</em> &lt; <em>S</em><sup><em>k</em> + 1</sup>0 ↔︎ <em>x</em> = <em>S</em><sup>00</sup> ∨ ... ∨ <em>S</em> = <em>S</em><sup><em>k</em></sup>0)</span></strong></p>
+<p>其证明归纳即可, 在此不再赘述</p>
+<p><strong>对于任意无变元项 <span class="math inline"><em>t</em></span>, 存在唯一的自然数 <span class="math inline"><em>n</em></span>, 使得 <span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>t</em> = <em>S</em><sup><em>n</em></sup>0</span></strong></p>
+<p>从 <span class="math inline"><em>t</em></span> 的构造递归证明, 分别应用 <span class="math inline"><em>A</em><sub><em>E</em></sub></span> 集中的拆分的公理, 对于唯一性, 之前已经说明了 <span class="math inline"><em>A</em><sub><em>E</em></sub></span> 是一个子理论, 如果不唯一则不满足 <span class="math inline">𝔑</span></p>
+<p><strong>对于任意在 <span class="math inline">𝔑</span> 中为真的无量词句子 <span class="math inline"><em>t</em></span>, <span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>t</em></span></strong></p>
+<p>习题2证明todo()</p>
+<p><strong>若 <span class="math inline"><em>t</em></span> 是 <span class="math inline"><em>m</em><em>a</em><em>t</em><em>h</em><em>f</em><em>r</em><em>a</em><em>k</em><em>N</em></span> 中为真的存在句子, 则 <span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>t</em></span></strong></p>
+<p>证明依赖上面一个定理, <span class="math inline">∃<em>v</em><sub>1</sub>∃<em>v</em><sub>2</sub><em>θ</em></span> 在 <span class="math inline">𝔑</span> 中为真, 存在自然数 <span class="math inline"><em>m</em></span>, <span class="math inline"><em>n</em></span>, 使得 <span class="math inline"><em>θ</em>(<em>S</em><sup><em>m</em></sup>0, <em>S</em><sup><em>n</em></sup>0)</span> 在 <span class="math inline">𝔑</span> 中为真, 然后参考上面的定理</p>
+<h2 id="可表示关系">可表示关系</h2>
+<p>我们使用公式来定义 <span class="math inline"><em>R</em></span></p>
+<p><span class="math inline"> &lt; <em>a</em><sub>1</sub>, ..., <em>a</em><sub><em>m</em></sub> &gt;  ∈ <em>R</em> ⇔ ⊨<sub>𝔑</sub><em>ρ</em>[<em>a</em><sub>1</sub>, ..., <em>a</em><sub><em>m</em></sub>] ⇔ ⊨<sub>𝔑</sub><em>ρ</em>(<em>S</em><sup><em>a</em><sub>1</sub></sup>0, ..., <em>S</em><sup><em>a</em><sub><em>m</em></sub></sup>0)</span></p>
+<p>定义 <span class="math inline"><em>T</em></span> 是含有 <span class="math inline">0</span> 和 <span class="math inline"><em>S</em></span> 的语言中的任意一个理论, 则 <span class="math inline"><em>ρ</em></span> 在 <span class="math inline"><em>T</em></span> 中表示 <span class="math inline"><em>R</em></span> 当且仅当对于 <span class="math inline"><em>N</em></span> 中的每一个 <span class="math inline"><em>a</em><sub>1</sub>, ..., <em>a</em><sub><em>n</em></sub></span></p>
+<p><span class="math inline"> &lt; <em>a</em><sub>1</sub>, ..., <em>a</em><sub><em>m</em></sub> &gt;  ∈ <em>R</em> ⇒ <em>ρ</em>(<em>S</em><sup><em>a</em><sub>1</sub></sup>0, ..., <em>S</em><sup><em>a</em><sub><em>m</em></sub></sup>0) ∈ <em>T</em></span></p>
+<p><span class="math inline"> &lt; <em>a</em><sub>1</sub>, ..., <em>a</em><sub><em>m</em></sub> &gt;  ∉ <em>R</em> ⇒ <em>ρ</em>(<em>S</em><sup><em>a</em><sub>1</sub></sup>0, ..., <em>S</em><sup><em>a</em><sub><em>m</em></sub></sup>0) ∉ <em>T</em></span></p>
+<p>一个关系在 <span class="math inline"><em>T</em></span> 中是可表示的, 当且仅当存在一个公式, 它在 <span class="math inline"><em>T</em></span> 中表示该关系</p>
+<p>若公式 <span class="math inline"><em>ϕ</em></span> 中只有 <span class="math inline"><em>v</em><sub>1</sub>, ...<em>v</em><sub><em>m</em></sub></span> 是自由变元, 我们称 <span class="math inline"><em>ϕ</em></span> 由 <span class="math inline"><em>A</em><sub><em>E</em></sub></span> 数字确定, 当且仅当对于任意的自然数 <span class="math inline"><em>a</em><sub>1</sub>, ..., <em>a</em><sub><em>m</em></sub></span></p>
+<p><span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>ϕ</em>(<em>S</em><sub>10</sub><sup><em>a</em></sup>, ..., <em>S</em><sub><em>m</em></sub><sup><em>a</em></sup>0)</span></p>
+<p><span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ ¬<em>ϕ</em>(<em>S</em><sub>10</sub><sup><em>a</em></sup>, ..., <em>S</em><sub><em>m</em></sub><sup><em>a</em></sup>0)</span></p>
+<p><span class="math inline"><em>ρ</em></span> 在 <span class="math inline"><em>C</em><em>n</em><em>A</em><sub><em>E</em></sub></span> 中表示关系 <span class="math inline"><em>R</em></span> 当且仅当</p>
+<ol type="1">
+<li><p><span class="math inline"><em>ρ</em></span> 由 <span class="math inline"><em>A</em><sub><em>E</em></sub></span> 数字确定, 且</p></li>
+<li><p><span class="math inline"><em>ρ</em></span> 在 <span class="math inline">𝔑</span> 中定义 <span class="math inline"><em>R</em></span></p></li>
+</ol>
+<p>可表示描述的是一个关系是否可以被形式语言表示</p>
+<p>可定义描述的是一个性质可不可以被结构中的形式语言表达</p>
+<h3 id="可表示函数">可表示函数</h3>
+<p>函数表示</p>
+<p><br /><span class="math display"><em>A</em><sub><em>E</em></sub> ⊢ ∀<em>v</em><sub><em>m</em> + 1</sub>[<em>ϕ</em>(<em>S</em><sup><em>a</em><sub>1</sub></sup>0, ..., <em>S</em><sub><em>a</em><sub><em>m</em></sub></sub>0, <em>v</em><sub><em>m</em> + 1</sub>) ↔︎ <em>v</em><sub><em>m</em> + 1</sub> = <em>s</em><sup><em>f</em></sup>(<em>a</em><sub>1</sub>, ..., <em>a</em><sub><em>m</em></sub>)0]</span><br /></p>
+<p>如果 <span class="math inline"><em>ϕ</em></span> 在 <span class="math inline"><em>C</em><em>n</em><em>A</em><sub><em>E</em></sub></span> 中函数表示 <span class="math inline"><em>f</em></span>, 则其在 <span class="math inline"><em>C</em><em>n</em><em>A</em><sub><em>E</em></sub></span> 中表示 <span class="math inline"><em>f</em></span></p>
+<p><strong>设 <span class="math inline"><em>f</em></span> 是 <span class="math inline"><em>N</em></span> 上的函数, 其作为关系在 <span class="math inline"><em>C</em><em>n</em><em>A</em><sub><em>E</em></sub></span> 中是可表示的, 那么我们能够找到在 <span class="math inline"><em>C</em><em>n</em><em>A</em><sub><em>E</em></sub></span> 中函数表示f的公式 <span class="math inline"><em>ϕ</em></span></strong></p>
+<p>假设 <span class="math inline"><em>f</em></span> 是一元函数</p>
+<p><br /><span class="math display">∀<em>v</em><sub>2</sub>[<em>ϕ</em>(<em>S</em><sup><em>a</em></sup>0, <em>v</em><sub>2</sub>) ↔︎ <em>v</em><sub>2</sub> = <em>S</em><sup><em>f</em>(<em>a</em>)</sup>0]</span><br /></p>
+<p>等价于</p>
+<p><br /><span class="math display"><em>ϕ</em>(<em>S</em><sup><em>a</em></sup>0, <em>S</em><sup><em>f</em>(<em>a</em>)</sup>0)</span><br /></p>
+<p>且</p>
+<p><br /><span class="math display">∀<em>v</em><sub>2</sub>[<em>ϕ</em>(<em>S</em><sup><em>a</em></sup>0, <em>v</em><sub>2</sub>) → <em>v</em><sub>2</sub> = <em>S</em><sup><em>f</em></sup>(<em>a</em>)0]</span><br /></p>
+<p>即一个特殊情况和变量形式的一般情况</p>
+<p>若想要能够函数表示, 则对于上述两个句子都要成立</p>
+<p>公式2等价</p>
+<p><br /><span class="math display">∀<em>v</em><sub>2</sub>[<em>θ</em>(<em>S</em><sup><em>a</em></sup>0, <em>v</em><sub>2</sub>) ∧ ∀<em>z</em>(<em>z</em> &lt; <em>v</em><sub>2</sub> → ¬<em>θ</em>(<em>v</em><sub>1</sub>, <em>z</em>))]</span><br /></p>
+<p>即证明</p>
+<p><br /><span class="math display"><em>A</em><sub><em>E</em></sub> ∪ <em>θ</em>(<em>S</em><sup><em>a</em></sup>0, <em>v</em><sub>2</sub>), ∀<em>z</em>(<em>z</em> &lt; <em>v</em><sub>2</sub> → ¬<em>θ</em>(<em>S</em><sup><em>a</em></sup>0, <em>z</em>)) ⊢ <em>v</em><sub>2</sub> = <em>S</em><sup><em>f</em></sup>(<em>a</em>)0</span><br /></p>
+<p>即 <span class="math inline">$\Gamma \vdash v_2 \not &lt; S^{f(a)} 0$</span> 和 <span class="math inline">$\Gamma \vdash v_2 \not &gt; S^{f(a)} 0$</span></p>
+<p><span class="math inline"><em>Γ</em></span> 中已经有 <span class="math inline"><em>S</em><sup><em>f</em>(<em>a</em>)</sup>0 &lt; <em>v</em><sub>2</sub> → ¬<em>θ</em>(<em>S</em><sup><em>a</em></sup>0, <em>S</em><sup><em>f</em>(<em>a</em>)</sup>0)</span></p>
+<p><span class="math inline"><em>θ</em>(<em>S</em><sup><em>a</em></sup>0, <em>S</em><sup><em>f</em>(<em>a</em>)</sup>0)</span> 又是已知的</p>
+<p><br /><span class="math display"><em>v</em><sub>2</sub> &lt; <em>S</em><sup><em>f</em>(<em>a</em>)0</sup> ↔︎ <em>v</em><sub>2</sub> = <em>S</em><sup>0</sup>9∨,...,  ∨ <em>v</em><sub>2</sub> = <em>S</em><sup><em>f</em>(<em>a</em>) − 1</sup>0</span><br /></p>
+<p><br /><span class="math display">¬<em>θ</em>(<em>S</em><sup><em>a</em></sup>0, <em>S</em><sup><em>b</em></sup>0), <em>b</em> = 0, ..., <em>f</em>(<em>a</em>) − 1</span><br /></p>
+<p>可以得到</p>
+<p><br /><span class="math display"><em>v</em><sub>2</sub> &lt; <em>S</em><sup><em>f</em></sup>(<em>a</em>)0 → ¬<em>θ</em>(<em>S</em><sup><em>a</em></sup>0, <em>v</em><sub>2</sub>)</span><br /></p>
+<h3 id="编目">编目</h3>
 
                 
               </div>
