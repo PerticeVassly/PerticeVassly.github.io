@@ -27,7 +27,7 @@
 <meta property="og:description" content="可判定性 我们发现一些问题的是无法解的，称之为不可判定问题 M(x) 成为可判定的, 如果其特征函数可计算 $$ C_M(x) &#x3D; \begin{cases} 1, &amp; \text{ iff } M(x) \text{成立} \\ 0, &amp; \text{ iff } M(x) \text{不成立} \end{cases} $$ 我们定义集合 Wx 为编号为 x 的图灵机可以被接受的">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2026-12-24T03:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-24T12:20:56.584Z">
+<meta property="article:modified_time" content="2026-12-24T12:30:47.092Z">
 <meta property="article:author" content="eqsun">
 <meta property="article:tag" content="math-logic">
 <meta name="twitter:card" content="summary_large_image">
@@ -326,7 +326,7 @@
       <span class="post-meta mr-2">
         <i class="iconfont icon-chart"></i>
         
-          6.8k 字
+          6.7k 字
         
       </span>
     
@@ -469,7 +469,7 @@ $$</span><br /></p>
 <p>church论题可知 <span class="math inline"><em>f</em></span> 可计算, smn定理可知存在全可计算的 <span class="math inline"><em>k</em>(<em>x</em>)</span> 使得 <span class="math inline"><em>f</em>(<em>x</em>, <em>y</em>) = <em>ϕ</em><sub><em>k</em>(<em>x</em>)</sub>(<em>y</em>)</span></p>
 <p>对于 <span class="math inline"><em>ϕ</em><sub><em>k</em>(<em>x</em>)</sub></span> 其定义域和值域分别也就是 <span class="math inline"><em>W</em><sub><em>k</em>(<em>x</em>)</sub></span> 和 <span class="math inline"><em>E</em><sub><em>k</em>(<em>x</em>)</sub></span></p>
 <p>所以 <span class="math inline"><em>x</em> ∈ <em>W</em><sub><em>x</em></sub> ⇒ <em>W</em><sub><em>k</em>(<em>x</em>)</sub> = <em>E</em><sub><em>k</em>(<em>x</em>)</sub> = <em>N</em></span>, 所以 <span class="math inline"><em>c</em> ∈ <em>W</em><sub><em>k</em>(<em>x</em>)</sub></span> 并且 <span class="math inline"><em>c</em> ∈ <em>E</em><sub><em>k</em>(<em>x</em>)</sub></span></p>
-<p>所以 <span class="math inline">$x \not\in W_x \Rightarrow W_{k(x)} = E_{k(x)} = \empty$</span>, 所以 <span class="math inline"><em>c</em> ∉ <em>W</em><sub><em>k</em>(<em>x</em>)</sub></span> 并且 <span class="math inline"><em>c</em> ∉ <em>E</em><sub><em>k</em>(<em>x</em>)</sub></span></p>
+<p>所以 <span class="math inline"><em>x</em> ∉ <em>W</em><sub><em>x</em></sub> ⇒ <em>W</em><sub><em>k</em>(<em>x</em>)</sub> = <em>E</em><sub><em>k</em>(<em>x</em>)</sub> = ∅</span>, 所以 <span class="math inline"><em>c</em> ∉ <em>W</em><sub><em>k</em>(<em>x</em>)</sub></span> 并且 <span class="math inline"><em>c</em> ∉ <em>E</em><sub><em>k</em>(<em>x</em>)</sub></span></p>
 <p>假设 <span class="math inline"><em>c</em> ∈ <em>W</em><sub><em>x</em></sub></span> 的特征函数是 <span class="math inline"><em>g</em>(<em>x</em>)</span></p>
 <p><br /><span class="math display">$$
 g(k(x)) = \begin{cases}
@@ -478,7 +478,7 @@ g(k(x)) = \begin{cases}
 \end{cases}
 $$</span><br /></p>
 <p>这个特征函数是不可计算的</p>
-<p><strong>Rice Therom，设任一集合 <span class="math inline">𝔅 ⊆ ℭ<sub>1</sub></span> 且 <span class="math inline">$\mathfrak{B} \not = \empty, \mathfrak{C_1}$</span>. 则问题 <span class="math inline"><em>ϕ</em><sub><em>x</em></sub> ∈ 𝔅</span> 是不可判定的.</strong></p>
+<p><strong>Rice Therom，设任一集合 <span class="math inline">𝔅 ⊆ ℭ<sub>1</sub></span> 且 <span class="math inline">$\mathfrak{B} \not = \emptyset, \mathfrak{C_1}$</span>. 则问题 <span class="math inline"><em>ϕ</em><sub><em>x</em></sub> ∈ 𝔅</span> 是不可判定的.</strong></p>
 <p><span class="math inline">𝔅</span> 表示部分可计算函数的集合, <span class="math inline">ℭ<sub>1</sub></span> 表示一元部分可计算函数的集合</p>
 <p>对于任意一个具有非平凡性质的一元部分可计算函数的集合，一个程序是否属于它是都是不可判定的。</p>
 <p>以下问题都是不可判定的</p>
@@ -500,8 +500,8 @@ $$</span><br /></p>
 \end{cases}
 $$</span><br /></p>
 <p>对于 <span class="math inline"><em>x</em> ∈ <em>W</em><sub><em>x</em></sub>, <em>W</em><sub><em>k</em>(<em>x</em>)</sub> = <em>N</em></span></p>
-<p>对于 <span class="math inline">$x \not\in W_x, W_{k(x)} = \empty$</span></p>
-<p>我们可以找到一个程序 <span class="math inline">$W_p = \empty$</span></p>
+<p>对于 <span class="math inline"><em>x</em> ∉ <em>W</em><sub><em>x</em></sub>, <em>W</em><sub><em>k</em>(<em>x</em>)</sub> = ∅</span></p>
+<p>我们可以找到一个程序 <span class="math inline"><em>W</em><sub><em>p</em></sub> = ∅</span></p>
 <p>此时我们有 <span class="math inline"><em>W</em><sub><em>p</em></sub> = <em>W</em><sub><em>k</em>(<em>x</em>)</sub> ⇔ <em>x</em> ∉ <em>W</em><sub><em>x</em></sub></span></p>
 <p>这个问题的特征函数为</p>
 <p><br /><span class="math display">$$
@@ -572,7 +572,7 @@ g(k(x)) \begin{cases}
 \end{cases}
 $$</span><br /></p>
 <p>不可计算</p>
-<p><strong><span class="math inline">$W_x = \empty$</span></strong></p>
+<p><strong><span class="math inline"><em>W</em><sub><em>x</em></sub> = ∅</span></strong></p>
 <p><br /><span class="math display">$$
 f(x, y) = \begin{cases}
 y, &amp; x \in W_x \\
@@ -588,8 +588,8 @@ $$</span><br /></p>
 <p>则我们计算 <span class="math inline"><em>g</em>(<em>k</em>(<em>x</em>))</span> 的时候</p>
 <p><br /><span class="math display">$$
 g(k(x)) =\begin{cases}
-1, &amp; W_{k(x)} = \empty \Leftrightarrow x \not \in W_x \\
-0, &amp; W_{k(x)} \not= \empty \Leftrightarrow x \in W_x
+1, &amp; W_{k(x)} = \emptyset \Leftrightarrow x \not \in W_x \\
+0, &amp; W_{k(x)} \not= \emptyset \Leftrightarrow x \in W_x
 \end{cases}
 $$</span><br /></p>
 <h1 id="部分可判定">部分可判定</h1>
@@ -689,11 +689,11 @@ $$</span><br /></p>
 <p>这个很显然, 不再赘述</p>
 <p><strong>任意递归集合为递归可枚举集</strong></p>
 <p>这个很显然, 不再赘述</p>
-<p><strong><span class="math inline">$\{x : W_x \not= \empty\}$</span> 为递归可枚举集</strong></p>
+<p><strong><span class="math inline">$\{x : W_x \not= \emptyset\}$</span> 为递归可枚举集</strong></p>
 <p><br /><span class="math display">$$
 f(x) = \begin{cases}
-1, &amp; W_x \not = \empty \\
-\uparrow, &amp; W_x = \empty
+1, &amp; W_x \not = \emptyset \\
+\uparrow, &amp; W_x = \emptyset
 \end{cases}
 $$</span><br /></p>
 <p><br /><span class="math display">$$
@@ -727,7 +727,7 @@ x, &amp; f(x) = 1 \\
 $$</span><br /></p>
 <p><strong>假设 <span class="math inline"><em>A</em> ⊆ <em>N</em></span>, 则下列命题等价</strong></p>
 <p><strong>1) <span class="math inline"><em>A</em></span> 为 <span class="math inline"><em>r</em>.<em>e</em></span>.</strong></p>
-<p><strong>2) <span class="math inline">$A = \empty$</span> 或者 <span class="math inline"><em>A</em></span> 是一元全可计算函数的值域</strong></p>
+<p><strong>2) <span class="math inline"><em>A</em> = ∅</span> 或者 <span class="math inline"><em>A</em></span> 是一元全可计算函数的值域</strong></p>
 <p><strong>3) <span class="math inline"><em>A</em></span> 是一个一元(部分)可计算函数的值域</strong></p>
 <ol type="1">
 <li>-&gt; (2)</li>
