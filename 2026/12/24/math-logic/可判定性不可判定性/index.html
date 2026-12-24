@@ -22,12 +22,12 @@
     <meta name="description" content="可判定性 我们发现一些问题的是无法解的，称之为不可判定问题 M(x) 成为可判定的, 如果其特征函数可计算 $$ C_M(x) &#x3D; \begin{cases} 1, &amp; \text{ iff } M(x) \text{成立} \\ 0, &amp; \text{ iff } M(x) \text{不成立} \end{cases} $$ 我们定义集合 Wx 为编号为 x 的图灵机可以被接受的">
 <meta property="og:type" content="article">
 <meta property="og:title" content="可判定性">
-<meta property="og:url" content="http://example.com/2026/09/24/math-logic/%E5%8F%AF%E5%88%A4%E5%AE%9A%E6%80%A7%E4%B8%8D%E5%8F%AF%E5%88%A4%E5%AE%9A%E6%80%A7/index.html">
+<meta property="og:url" content="http://example.com/2026/12/24/math-logic/%E5%8F%AF%E5%88%A4%E5%AE%9A%E6%80%A7%E4%B8%8D%E5%8F%AF%E5%88%A4%E5%AE%9A%E6%80%A7/index.html">
 <meta property="og:site_name" content="eqsun&#39;s blog">
 <meta property="og:description" content="可判定性 我们发现一些问题的是无法解的，称之为不可判定问题 M(x) 成为可判定的, 如果其特征函数可计算 $$ C_M(x) &#x3D; \begin{cases} 1, &amp; \text{ iff } M(x) \text{成立} \\ 0, &amp; \text{ iff } M(x) \text{不成立} \end{cases} $$ 我们定义集合 Wx 为编号为 x 的图灵机可以被接受的">
 <meta property="og:locale" content="zh_CN">
-<meta property="article:published_time" content="2026-09-24T03:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-20T11:52:58.727Z">
+<meta property="article:published_time" content="2026-12-24T03:00:00.000Z">
+<meta property="article:modified_time" content="2026-12-24T12:20:56.584Z">
 <meta property="article:author" content="eqsun">
 <meta property="article:tag" content="math-logic">
 <meta name="twitter:card" content="summary_large_image">
@@ -314,8 +314,8 @@
     
       <span class="post-meta">
         <i class="iconfont icon-date-fill" aria-hidden="true"></i>
-        <time datetime="2026-09-24 11:00" pubdate>
-          2026年9月24日 上午
+        <time datetime="2026-12-24 11:00" pubdate>
+          2026年12月24日 上午
         </time>
       </span>
     
@@ -326,7 +326,7 @@
       <span class="post-meta mr-2">
         <i class="iconfont icon-chart"></i>
         
-          2.5k 字
+          6.8k 字
         
       </span>
     
@@ -337,7 +337,7 @@
         
         
         
-          21 分钟
+          57 分钟
         
       </span>
     
@@ -381,7 +381,7 @@
             
               <div class="markdown-body">
                 
-                <h3 id="可判定性">可判定性</h3>
+                <h1 id="可判定性">可判定性</h1>
 <p>我们发现一些问题的是无法解的，称之为不可判定问题</p>
 <p><strong>M(x) 成为可判定的, 如果其特征函数可计算</strong></p>
 <p><br /><span class="math display">$$
@@ -459,6 +459,7 @@ $$</span><br /></p>
 <p><strong><span class="math inline"><em>ϕ</em><sub><em>x</em></sub> = <em>ϕ</em><sub><em>y</em></sub></span> 是不可判定的。</strong></p>
 <p>显然如果后者为 <span class="math inline"><em>ϕ</em><sub><em>c</em></sub> = 0</span>, 再定义 <span class="math inline"><em>ϕ</em><sub><em>x</em></sub> = <em>ϕ</em><sub><em>y</em></sub></span> 的特征函数是 <span class="math inline"><em>f</em>(<em>x</em>, <em>y</em>)</span>, 则 <span class="math inline"><em>f</em>(<em>x</em>, <em>c</em>)</span> 是 <span class="math inline"><em>p</em><em>h</em><em>i</em><sub><em>x</em></sub> = 0</span> 的特征函数, 其是不可计算的, <span class="math inline"><em>f</em>(<em>x</em>, <em>c</em>)</span> 又是 <span class="math inline"><em>f</em>(<em>x</em>, <em>y</em>)</span> 的一种情况, 则 <span class="math inline"><em>f</em></span> 也是不可计算的, 证明得到不可判定</p>
 <p><strong><span class="math inline"><em>c</em> ∈ <em>W</em><sub><em>x</em></sub>, <em>c</em> ∈ <em>E</em><sub><em>x</em></sub></span> 都是不可判定的</strong></p>
+<p>其中 <span class="math inline"><em>E</em><sub><em>x</em></sub></span> 表示程序 <span class="math inline"><em>x</em></span> 在输入任意的情况下(不停机)的输出的集合</p>
 <p><br /><span class="math display">$$
 f(x, y) = \begin{cases}
 y, &amp; x \in W_x \\
@@ -468,26 +469,290 @@ $$</span><br /></p>
 <p>church论题可知 <span class="math inline"><em>f</em></span> 可计算, smn定理可知存在全可计算的 <span class="math inline"><em>k</em>(<em>x</em>)</span> 使得 <span class="math inline"><em>f</em>(<em>x</em>, <em>y</em>) = <em>ϕ</em><sub><em>k</em>(<em>x</em>)</sub>(<em>y</em>)</span></p>
 <p>对于 <span class="math inline"><em>ϕ</em><sub><em>k</em>(<em>x</em>)</sub></span> 其定义域和值域分别也就是 <span class="math inline"><em>W</em><sub><em>k</em>(<em>x</em>)</sub></span> 和 <span class="math inline"><em>E</em><sub><em>k</em>(<em>x</em>)</sub></span></p>
 <p>所以 <span class="math inline"><em>x</em> ∈ <em>W</em><sub><em>x</em></sub> ⇒ <em>W</em><sub><em>k</em>(<em>x</em>)</sub> = <em>E</em><sub><em>k</em>(<em>x</em>)</sub> = <em>N</em></span>, 所以 <span class="math inline"><em>c</em> ∈ <em>W</em><sub><em>k</em>(<em>x</em>)</sub></span> 并且 <span class="math inline"><em>c</em> ∈ <em>E</em><sub><em>k</em>(<em>x</em>)</sub></span></p>
-<p>所以 <span class="math inline">$x \not\in W_x \Rightarrow W_{k(x)} = E_{k(x)} = \empty$</span>, 所以 <span class="math inline"><em>c</em> ∉ <em>W</em><sub><em>k</em>(<em>x</em>)</sub></span> 并且 <span class="math inline"><em>c</em><em>n</em><em>o</em><em>t</em> ∈ <em>E</em><sub><em>k</em>(<em>x</em>)</sub></span></p>
+<p>所以 <span class="math inline">$x \not\in W_x \Rightarrow W_{k(x)} = E_{k(x)} = \empty$</span>, 所以 <span class="math inline"><em>c</em> ∉ <em>W</em><sub><em>k</em>(<em>x</em>)</sub></span> 并且 <span class="math inline"><em>c</em> ∉ <em>E</em><sub><em>k</em>(<em>x</em>)</sub></span></p>
 <p>假设 <span class="math inline"><em>c</em> ∈ <em>W</em><sub><em>x</em></sub></span> 的特征函数是 <span class="math inline"><em>g</em>(<em>x</em>)</span></p>
 <p><br /><span class="math display">$$
 g(k(x)) = \begin{cases}
-1, &amp; x \in W_x \\
-0, &amp; x \not \in W_x
+1, &amp; c \in W_{k(x)} \Leftrightarrow x \in W_x  \\
+0, &amp; c \not \in W_{k(x) } \Leftrightarrow x \not \in W_x 
 \end{cases}
 $$</span><br /></p>
 <p>这个特征函数是不可计算的</p>
 <p><strong>Rice Therom，设任一集合 <span class="math inline">𝔅 ⊆ ℭ<sub>1</sub></span> 且 <span class="math inline">$\mathfrak{B} \not = \empty, \mathfrak{C_1}$</span>. 则问题 <span class="math inline"><em>ϕ</em><sub><em>x</em></sub> ∈ 𝔅</span> 是不可判定的.</strong></p>
 <p><span class="math inline">𝔅</span> 表示部分可计算函数的集合, <span class="math inline">ℭ<sub>1</sub></span> 表示一元部分可计算函数的集合</p>
 <p>对于任意一个具有非平凡性质的一元部分可计算函数的集合，一个程序是否属于它是都是不可判定的。</p>
-<h3 id="部分可判定">部分可判定</h3>
+<p>以下问题都是不可判定的</p>
+<p><strong><span class="math inline"><em>x</em> ∈ <em>E</em><sub><em>x</em></sub></span></strong></p>
+<p><strong><span class="math inline"><em>x</em> ∈ <em>E</em><sub><em>y</em></sub></span></strong></p>
+<p>上面已经证明过了</p>
+<p><strong><span class="math inline"><em>W</em><sub><em>x</em></sub> = <em>W</em><sub><em>y</em></sub></span></strong></p>
+<p><br /><span class="math display">$$
+f(x, y) = \begin{cases}
+0, &amp; x \in W_x \\
+\uparrow, &amp; x \not \in W_x
+\end{cases}
+$$</span><br /></p>
+<p>由 church 论题和 smn 定理</p>
+<p><br /><span class="math display">$$
+\phi_{k(x)}(y) = \begin{cases}
+0, &amp; x \in W_x \\
+\uparrow, &amp; x \not \in W_x
+\end{cases}
+$$</span><br /></p>
+<p>对于 <span class="math inline"><em>x</em> ∈ <em>W</em><sub><em>x</em></sub>, <em>W</em><sub><em>k</em>(<em>x</em>)</sub> = <em>N</em></span></p>
+<p>对于 <span class="math inline">$x \not\in W_x, W_{k(x)} = \empty$</span></p>
+<p>我们可以找到一个程序 <span class="math inline">$W_p = \empty$</span></p>
+<p>此时我们有 <span class="math inline"><em>W</em><sub><em>p</em></sub> = <em>W</em><sub><em>k</em>(<em>x</em>)</sub> ⇔ <em>x</em> ∉ <em>W</em><sub><em>x</em></sub></span></p>
+<p>这个问题的特征函数为</p>
+<p><br /><span class="math display">$$
+g(x , y) = \begin{cases}
+1, &amp; W_x = W_y \\
+0, &amp; W_x \not= W_y
+\end{cases}
+$$</span><br /></p>
+<p>当我们在计算 <span class="math inline"><em>g</em>(<em>p</em>, <em>k</em>(<em>x</em>))</span> 的时候, 出现永不停机, 此函数不可计算得证</p>
+<p><strong><span class="math inline"><em>ϕ</em><sub><em>x</em></sub>(<em>x</em>) = 0</span></strong></p>
+<p>考察其特征函数</p>
+<p><br /><span class="math display">$$
+g(x) = \begin{cases}
+1, &amp; \phi_x(x) = 0 \\
+0, &amp; \phi_x(x) \not= 0
+\end{cases}
+$$</span><br /></p>
+<p>有</p>
+<p><br /><span class="math display">$$
+f(x, y) = \begin{cases}
+0, &amp; x \in W_x \\
+\uparrow, &amp; x \in W_x
+\end{cases}
+$$</span><br /></p>
+<p><br /><span class="math display">$$
+\phi_{k(x)}(y) = \begin{cases}
+0, &amp; x \in W_x \\
+\uparrow, &amp; x \in W_x
+\end{cases}
+$$</span><br /></p>
+<p><span class="math inline">$\phi_{k(x)}(k(x)) \not= 0 \Leftrightarrow k(x) \not\in W_{k(x)}$</span></p>
+<p><span class="math inline"><em>ϕ</em><sub><em>k</em>(<em>x</em>)</sub>(<em>k</em>(<em>x</em>)) = 0 ⇔ <em>k</em>(<em>x</em>) ∈ <em>W</em><sub><em>k</em>(<em>x</em>)</sub></span></p>
+<p>当我计算 <span class="math inline"><em>g</em>(<em>k</em>(<em>x</em>))</span> 的时候出现不可判定的问题, 所以此特征函数不可计算</p>
+<p><strong><span class="math inline"><em>ϕ</em><sub><em>x</em></sub>(<em>y</em>) = 0</span></strong></p>
+<p><br /><span class="math display">$$
+f(x, y) = \begin{cases}
+0, &amp; x \in W_x \\
+\uparrow, &amp; x \not\in W_x
+\end{cases}
+$$</span><br /></p>
+<p><br /><span class="math display">$$
+\phi_{k(x)}(y) = \begin{cases}
+0, &amp; x \in W_x \\
+\uparrow, &amp; x \not\in W_x
+\end{cases}
+$$</span><br /></p>
+<p>此时当我计算其特征函数 <span class="math inline"><em>g</em>(<em>k</em>(<em>x</em>), <em>y</em>)</span> 的时候, 出现不可判定的情况</p>
+<p><strong><span class="math inline"><em>ϕ</em><sub><em>x</em></sub>(<em>x</em>)</span> 是全的且为常数</strong> 即对所有输入都停机且无论输入是什么, 输出总是相同</p>
+<p><br /><span class="math display">$$
+f(x, y) = \begin{cases}
+0, &amp; x \in W_x \\
+\uparrow, &amp; x \not \in W_x
+\end{cases}
+$$</span><br /></p>
+<p><br /><span class="math display">$$
+\phi_{k(x)}(y) = \begin{cases}
+0, &amp; x \in W_x \\
+\uparrow, &amp; x \not \in W_x
+\end{cases}
+$$</span><br /></p>
+<p><span class="math inline"><em>ϕ</em><sub><em>k</em>(<em>x</em>)</sub><em>是</em><em>全</em><em>的</em><em>且</em><em>为</em><em>常</em><em>数</em> ⇔ <em>x</em> ∈ <em>W</em><sub><em>x</em></sub></span></p>
+<p><span class="math inline">¬(<em>ϕ</em><sub><em>k</em>(<em>x</em>)</sub><em>是</em><em>全</em><em>的</em><em>且</em><em>为</em><em>常</em><em>数</em>) ⇔ <em>x</em> ∉ <em>W</em><sub><em>x</em></sub></span></p>
+<p>上述函数的特征函数在计算 g(k(x)) 的时候变为</p>
+<p><br /><span class="math display">$$
+g(k(x)) \begin{cases}
+1, &amp; \phi_{k(x)} 是全的且为常数 \\
+1, &amp; \neg (\phi_{k(x)} 是全的且为常数)
+\end{cases}
+$$</span><br /></p>
+<p>不可计算</p>
+<p><strong><span class="math inline">$W_x = \empty$</span></strong></p>
+<p><br /><span class="math display">$$
+f(x, y) = \begin{cases}
+y, &amp; x \in W_x \\
+\uparrow, &amp; x \not \in W_x
+\end{cases}
+$$</span><br /></p>
+<p><br /><span class="math display">$$
+\phi_{k(x)}(y) = \begin{cases}
+y, &amp; x \in W_x \\
+\uparrow, &amp; x \not \in W_x
+\end{cases}
+$$</span><br /></p>
+<p>则我们计算 <span class="math inline"><em>g</em>(<em>k</em>(<em>x</em>))</span> 的时候</p>
+<p><br /><span class="math display">$$
+g(k(x)) =\begin{cases}
+1, &amp; W_{k(x)} = \empty \Leftrightarrow x \not \in W_x \\
+0, &amp; W_{k(x)} \not= \empty \Leftrightarrow x \in W_x
+\end{cases}
+$$</span><br /></p>
+<h1 id="部分可判定">部分可判定</h1>
 <p>对于 <span class="math inline"><em>M</em>(<em>x</em>)</span> 我们称之为部分可判定的，只要如下定义</p>
-<p><span class="math inline"><em>f</em> = {1, <em>M</em>(<em>x</em>)<em>成</em><em>立</em>; ↑,<em>M</em>(<em>x</em>)<em>不</em><em>成</em><em>立</em>}</span>, 是可计算的。停机问题是可计算的，即部分可判定的。</p>
-<p>对于 <span class="math inline"><em>x</em> ∉ <em>W</em><sub><em>x</em></sub></span>, 根据定义 <span class="math inline"><em>f</em> = {1, <em>x</em> ∉ <em>W</em><sub><em>x</em></sub>; ↑,<em>x</em> ∈ <em>W</em><sub><em>x</em></sub>}</span> 不可计算，因为 <span class="math inline"><em>x</em> ∉ <em>W</em><sub><em>x</em></sub></span> 就无法停机，因此不是部分可判定的</p>
-<h3 id="递归以及递归可枚举集">递归以及递归可枚举集</h3>
-<p>对于 <span class="math inline"><em>A</em></span> 是自然数的子集，如果 <span class="math inline"><em>A</em></span> 的特征函数是可计算的则称之为 <span class="math inline"><em>A</em></span> 递归的</p>
-<p><span class="math inline"><em>f</em>(<em>x</em>) = {1, <em>x</em> ∈ <em>A</em>; ↑,<em>x</em> ∉ <em>A</em>}</span> 也是可计算的，但是此时是部分可判定的，此S时称之为 <span class="math inline"><em>A</em></span> 为递归可枚举集 r.e</p>
-<p>停机集不是递归集但是是递归可枚举集合，停机集合的补集不是递归集，也不是递归可枚举集</p>
+<p><br /><span class="math display">$$
+f=  \begin{cases} 
+1, &amp; M(x) 成立 \\
+\uparrow, &amp; M(x) 不成立
+\end{cases}
+$$</span><br /></p>
+<p>是可计算的。</p>
+<p><strong>可以得到停机问题是部分可判定的</strong></p>
+<p>这个很显然</p>
+<p><strong><span class="math inline"><em>x</em> ∈ <em>W</em><sub><em>y</em></sub></span> 是部分可判定的</strong></p>
+<p><br /><span class="math display">$$
+f(x, y) = \begin{cases}
+1, &amp; x \in W_y \\
+\uparrow, &amp; x \not \in W_y
+\end{cases}
+$$</span><br /></p>
+<p><strong><span class="math inline"><em>x</em> ∈ <em>d</em><em>o</em><em>m</em>(<em>g</em>)</span> 是部分可判定的, 如果 <span class="math inline"><em>g</em></span> 可计算</strong></p>
+<p>直接构造即可, 在此不再赘述</p>
+<p><strong><span class="math inline"><em>x</em> ∉ <em>W</em><sub><em>x</em></sub></span> 不是部分可判定的</strong></p>
+<p><br /><span class="math display">$$
+f(x) = \begin{cases}
+1, &amp; x \not\in W_x \\
+\uparrow, &amp; x \in W_x
+\end{cases}
+$$</span><br /></p>
+<p>不可计算</p>
+<p><strong>假设 M(x, y)部分可判定, 证明一下关系均部分可判定</strong></p>
+<p><br /><span class="math display">$$
+f(x, y) = \begin{cases}
+1, &amp; M(x, y) \\
+\uparrow, &amp; \neg M(x, y)
+\end{cases}
+$$</span><br /></p>
+<p><strong>1) <span class="math inline">∃<em>y</em> &lt; <em>z</em><em>M</em>(<em>x</em>, <em>y</em>)</span></strong></p>
+<p><br /><span class="math display">$$
+g(x, y) = \begin{cases}
+1, &amp; R(x, z) \Leftrightarrow \exists k &lt; z (M(x, k)) \\
+\uparrow, &amp; \neg R(x, z) \Leftrightarrow \forall k &lt; z (\neg M(x, k))
+\end{cases}
+$$</span><br /></p>
+<p><br /><span class="math display">$$
+g(x, y) = \begin{cases}
+1, &amp; R(x, z) \Leftrightarrow \exists k &lt; z (f(x,k)\downarrow) \\
+\uparrow, &amp; \neg R(x, z) \Leftrightarrow \forall k &lt; z (f(x,k)\uparrow)
+\end{cases}
+$$</span><br /></p>
+<p>由于 <span class="math inline"><em>f</em></span> 部分可计算, 则 <span class="math inline"><em>g</em>(<em>x</em>, <em>y</em>)</span> 也部分可计算</p>
+<p>可以通过构建的一个并行的检验 <span class="math inline"><em>f</em>(<em>x</em>, <em>k</em>)</span> 有没有停机来实现</p>
+<p><strong>2) <span class="math inline">∀<em>y</em> &lt; <em>z</em><em>M</em>(<em>x</em>, <em>y</em>)</span></strong></p>
+<p><br /><span class="math display">$$
+g(x, y) = \begin{cases}
+1, &amp; R(x, z) \Leftrightarrow \forall k &lt; z (f(x,k)\downarrow) \\
+\uparrow, &amp; \neg R(x, z) \Leftrightarrow \exists k &lt; z (f(x,k)\uparrow)
+\end{cases}
+$$</span><br /></p>
+<p>依然使用并行检验的方式, 检验方式为串行执行 <span class="math inline"><em>f</em>(<em>x</em>, <em>k</em>)</span>, 当某一个不停机的时候整个也是不停机的</p>
+<p><strong>对于任意 <span class="math inline"><em>x</em></span>, <span class="math inline"><em>ϕ</em><sub><em>x</em></sub></span> 是常数函数是不可判定的</strong></p>
+<p>这里证明略去了, 之前已经证明了很多次了</p>
+<p><strong>对于任意 <span class="math inline"><em>x</em></span>, <span class="math inline"><em>ϕ</em><sub><em>x</em></sub></span> 的值域是无穷集是不可判定的</strong></p>
+<p><br /><span class="math display">$$
+f(x, y) = \begin{cases}
+y, &amp; x \in W_x \\
+\uparrow, &amp; x \not\in W_x
+\end{cases}
+$$</span><br /></p>
+<p><br /><span class="math display">$$
+\phi_{k(x)}(y) = \begin{cases}
+y, &amp; x \in W_x \\
+\uparrow, &amp; x \not\in W_x
+\end{cases}
+$$</span><br /></p>
+<p><span class="math inline"><em>ϕ</em><sub><em>k</em></sub>(<em>x</em>)<em>的</em><em>值</em><em>域</em><em>是</em><em>无</em><em>穷</em> ⇔ <em>x</em> ∈ <em>W</em><sub><em>x</em></sub></span></p>
+<p><span class="math inline">¬<em>ϕ</em><sub><em>k</em></sub>(<em>x</em>)<em>的</em><em>值</em><em>域</em><em>是</em><em>无</em><em>穷</em> ⇔ <em>x</em> ∉ <em>W</em><sub><em>x</em></sub></span></p>
+<p>不可判定</p>
+<h1 id="递归以及递归可枚举集">递归以及递归可枚举集</h1>
+<p><strong>对于 <span class="math inline"><em>A</em></span> 是自然数的子集，如果 <span class="math inline"><em>A</em></span> 的特征函数 <span class="math inline"><em>C</em><sub><em>A</em></sub></span> 是可计算的则称之为 <span class="math inline"><em>A</em></span> 递归的</strong></p>
+<p><strong>若 <span class="math inline"><em>A</em></span>, <span class="math inline"><em>B</em></span> 是递归集合, 则 <span class="math inline"><em>Ā</em></span>, <span class="math inline"><em>A</em> ∪ <em>B</em></span>, <span class="math inline"><em>A</em> ∩ <em>B</em></span>, <span class="math inline"><em>A</em> − <em>B</em></span> 也是递归集</strong></p>
+<p>比较显然, 在此不一一赘述</p>
+<p><span class="math inline"><em>A</em> ⊗ <em>B</em> = {<em>π</em>(<em>x</em>, <em>y</em>) : <em>x</em> ∈ <em>A</em> ∧ <em>x</em> ∈ <em>B</em>}</span> 其中 <span class="math inline"><em>π</em>(<em>x</em>, <em>y</em>) = 2<sup><em>x</em></sup>(2<em>y</em> + 1) − 1</span>. 证明 <span class="math inline"><em>A</em> ⊗ <em>B</em></span> 是递归的当且仅当 <span class="math inline"><em>A</em></span> 和 <span class="math inline"><em>B</em></span> 是递归的</p>
+<p>首先 <span class="math inline"><em>π</em></span> 是可计算的双射, 存在可计算函数 <span class="math inline"><em>π</em><sub>1</sub></span>, <span class="math inline"><em>π</em><sub>2</sub></span>, <span class="math inline"><em>π</em>(<em>π</em><sub>1</sub>(<em>z</em>), <em>π</em><sub>2</sub>(<em>z</em>)) = <em>z</em></span></p>
+<p>必要性:</p>
+<p>我们可以依次计算 <span class="math inline"><em>C</em><sub><em>A</em> ⊗ <em>B</em></sub>(0), ...</span> 直到出现一个计算停机且结果为 <span class="math inline">1</span> (因为非空所以总能找到), 我们可以找到 <span class="math inline"><em>C</em><sub><em>A</em> ⊗ <em>B</em></sub>(<em>z</em>) = 1</span>, 即 <span class="math inline"><em>z</em> ∈ <em>A</em> ⊗ <em>B</em></span>, 有 <span class="math inline"><em>π</em><sub>2</sub>(<em>z</em>) ∈ <em>B</em></span></p>
+<p>对于任意的 <span class="math inline"><em>x</em></span>, 如果我们想要知道 <span class="math inline"><em>x</em> ∈ <em>A</em></span>, 我们只需要计算 <span class="math inline"><em>π</em>(<em>x</em>.<em>π</em><sub>2</sub>(<em>z</em>))</span>, 然后判断该数在不再 <span class="math inline"><em>A</em> ⊗ <em>B</em></span> 即可, 如果 <span class="math inline"><em>π</em>(<em>x</em>, <em>π</em><sub>2</sub>(<em>z</em>)) ∈ <em>A</em> ⊗ <em>B</em></span>, 则 <span class="math inline"><em>x</em> ∈ <em>A</em></span>. 如果 <span class="math inline"><em>π</em>(<em>x</em>, <em>π</em><sub>2</sub>(<em>z</em>)) ∉ <em>A</em> ⊗ <em>B</em></span>, 则 <span class="math inline"><em>x</em> ∉ <em>A</em></span>, 因此 <span class="math inline"><em>A</em></span> 是递归的(其特征函数可计算)</p>
+<p><strong>如果 <span class="math inline"><em>A</em></span> 是递归可枚举集, 如果下面的函数是可计算的</strong> (注意这里不是特征函数)</p>
+<p><br /><span class="math display">$$
+f(x) = \begin{cases}
+1, &amp; x \in A \\
+\uparrow, &amp; x \not\in A
+\end{cases}
+$$</span><br /></p>
+<p><strong>(或者等价的, <span class="math inline"><em>x</em> ∈ <em>A</em></span> 是部分可判定的) 则称呼 A 为 r.e.</strong></p>
+<p><strong><span class="math inline"><em>K</em> = {<em>x</em> : <em>x</em> ∈ <em>W</em><sub><em>x</em></sub>}</span> 是递归可枚举集合</strong></p>
+<p>这个很显然, 不再赘述</p>
+<p><strong>任意递归集合为递归可枚举集</strong></p>
+<p>这个很显然, 不再赘述</p>
+<p><strong><span class="math inline">$\{x : W_x \not= \empty\}$</span> 为递归可枚举集</strong></p>
+<p><br /><span class="math display">$$
+f(x) = \begin{cases}
+1, &amp; W_x \not = \empty \\
+\uparrow, &amp; W_x = \empty
+\end{cases}
+$$</span><br /></p>
+<p><br /><span class="math display">$$
+f(x) = \begin{cases}
+1, &amp; \exists y \phi_x(y) \downarrow \\
+\uparrow, &amp; \forall y \phi_x(y) \uparrow
+\end{cases}
+$$</span><br /></p>
+<p>对于所有的 <span class="math inline"><em>y</em></span> 一次执行 <span class="math inline"><em>ϕ</em><sub><em>x</em></sub>(<em>y</em>)</span>, 如果有某个停机, 则返回 <span class="math inline">1</span></p>
+<p><strong><span class="math inline"><em>f</em></span> 是可计算函数, 则 <span class="math inline"><em>r</em><em>a</em><em>n</em>(<em>f</em>)</span> 为递归可枚举集</strong></p>
+<p><br /><span class="math display">$$
+g(x) = \begin{cases}
+1, &amp; x \in ran(f) \\
+\uparrow, &amp; x \not \in ran(f)
+\end{cases}
+$$</span><br /></p>
+<p>对于每个 <span class="math inline"><em>x</em></span> , 依次计算 <span class="math inline"><em>f</em>(0), <em>f</em>(1), ...</span> 如果 <span class="math inline"><em>x</em> ∈ <em>r</em><em>a</em><em>n</em>(<em>f</em>)</span> 则总能停机并返回 <span class="math inline">1</span></p>
+<p><strong><span class="math inline"><em>A</em></span> 是 <span class="math inline"><em>r</em>.<em>e</em>.</span> 集当且仅当它是一个一元可计算函数的定义域</strong></p>
+<p>由于 <span class="math inline"><em>A</em></span> 是 <span class="math inline"><em>r</em>.<em>e</em>.</span> 则存在 <span class="math inline"><em>f</em></span> 使得</p>
+<p><br /><span class="math display">$$
+f(x) = \begin{cases}
+1, &amp; x \in A \\
+\uparrow, &amp; x \not \in A
+\end{cases}
+$$</span><br /></p>
+<p><br /><span class="math display">$$
+h(x) = \begin{cases}
+x, &amp; f(x) = 1 \\
+\uparrow, &amp; f(x) \not= 1
+\end{cases}
+$$</span><br /></p>
+<p><strong>假设 <span class="math inline"><em>A</em> ⊆ <em>N</em></span>, 则下列命题等价</strong></p>
+<p><strong>1) <span class="math inline"><em>A</em></span> 为 <span class="math inline"><em>r</em>.<em>e</em></span>.</strong></p>
+<p><strong>2) <span class="math inline">$A = \empty$</span> 或者 <span class="math inline"><em>A</em></span> 是一元全可计算函数的值域</strong></p>
+<p><strong>3) <span class="math inline"><em>A</em></span> 是一个一元(部分)可计算函数的值域</strong></p>
+<ol type="1">
+<li>-&gt; (2)</li>
+</ol>
+<p>之前的证明可以得到 <span class="math inline"><em>A</em></span> 是一个一元可计算函数的定义域 <span class="math inline"><em>d</em><em>o</em><em>m</em>(<em>f</em>)</span>, 其 <span class="math inline"><em>f</em></span> 对应的而程序为 <span class="math inline"><em>P</em></span></p>
+<p><br /><span class="math display">$$
+g(x, t) = \begin{cases}
+x, &amp; P(x) \downarrow t 步骤以内 \\
+a, &amp; 否则
+\end{cases}
+$$</span><br /></p>
+<p><span class="math inline"><em>g</em></span> 是全可计算的</p>
+<p>我们有 <span class="math inline"><em>h</em>(<em>z</em>) = <em>g</em>((<em>z</em>)<sub>1</sub>, (<em>z</em>)<sub>2</sub>)</span>, 因此 <span class="math inline"><em>r</em><em>a</em><em>n</em>(<em>h</em>) = <em>r</em><em>a</em><em>n</em>(<em>g</em>) = <em>A</em></span></p>
+<ol start="2" type="1">
+<li><p>-&gt; (3) 平凡</p></li>
+<li><p>-&gt; (1)</p></li>
+</ol>
+<p><span class="math inline"><em>x</em> ∈ <em>A</em> ⇔ ∃<em>y</em><sub>1</sub>∃<em>y</em><sub><em>n</em></sub>(<em>h</em>(<em>y</em><sub>1</sub>, ..., <em>y</em><sub><em>n</em></sub>) = <em>x</em>)</span></p>
+<p><br /><span class="math display">$$
+f(x) = \begin{cases}
+1, &amp; x \in A \Leftrightarrow \exists y_1 \exists y_n (h(y_1, ..., y_n) = x) \\
+\uparrow, &amp; else
+\end{cases}
+$$</span><br /></p>
+<p><span class="math inline"><em>f</em></span> 可计算且 <span class="math inline"><em>A</em> = <em>d</em><em>o</em><em>m</em>(<em>f</em>)</span></p>
 
                 
               </div>
@@ -534,7 +799,7 @@ $$</span><br /></p>
   <div class="license-box my-3">
     <div class="license-title">
       <div>可判定性</div>
-      <div>http://example.com/2026/09/24/math-logic/可判定性不可判定性/</div>
+      <div>http://example.com/2026/12/24/math-logic/可判定性不可判定性/</div>
     </div>
     <div class="license-meta">
       
@@ -546,7 +811,7 @@ $$</span><br /></p>
       
         <div class="license-meta-item license-meta-date">
           <div>发布于</div>
-          <div>2026年9月24日</div>
+          <div>2026年12月24日</div>
         </div>
       
       
@@ -578,18 +843,12 @@ $$</span><br /></p>
                   <article class="post-prev col-6">
                     
                     
-                      <a href="/2026/09/25/jp/%E4%BA%94%E5%8D%81%E9%9F%B3%E5%9B%BE/" title="五十音图">
-                        <i class="iconfont icon-arrowleft"></i>
-                        <span class="hidden-mobile">五十音图</span>
-                        <span class="visible-mobile">上一篇</span>
-                      </a>
-                    
                   </article>
                   <article class="post-next col-6">
                     
                     
-                      <a href="/2026/05/19/test/AndroTest/" title="安卓测试入门">
-                        <span class="hidden-mobile">安卓测试入门</span>
+                      <a href="/2026/12/20/math-logic/%E9%9B%86%E5%90%88%E8%AE%BA/" title="集合论">
+                        <span class="hidden-mobile">集合论</span>
                         <span class="visible-mobile">下一篇</span>
                         <i class="iconfont icon-arrowright"></i>
                       </a>
