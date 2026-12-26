@@ -19,15 +19,15 @@
   <meta name="author" content="eqsun">
   <meta name="keywords" content="">
   
-    <meta name="description" content="四种固有属性 复杂性 Complexity 一致性 Conformity 可变形 Change 不可见性 Invisibility 瀑布模型 系统需求 软件需求 分析 程序设计 编码 测试 运行 TOC 约束理论简介 系统产出由瓶颈决定 五步聚焦法  识别瓶颈 榨取瓶颈 全系统迁就瓶颈 提升瓶颈能力 瓶颈转移后, 回到1  Naur的预言 程序设计的真正产物不是代码, 而是程序员头脑中的理论 两类">
+    <meta name="description" content="没有银弹 无论是在技术还是在管理方法上，没有任何一项单一的进展，能够单凭自身的力量，保证在十年内使生产率、可靠性和简洁性获得哪怕是一个数量级的提升。 因为其认为 根本任务是: 打造由抽象软件实体构成的复杂概念结构。 即困难的部分是规格说明（用精确、无歧义的语言描述组件的行为承诺，并刻意不谈实现。）、设计和测试这些概念上的结构，而不是对概 念进行表达。 次要任务是: 使用编程语言表达这些抽象实体，在">
 <meta property="og:type" content="article">
 <meta property="og:title" content="软件过程管理">
-<meta property="og:url" content="http://example.com/2025/12/07/se-process-management/%E8%BD%AF%E4%BB%B6%E8%BF%87%E7%A8%8B%E7%AE%A1%E7%90%86/index.html">
+<meta property="og:url" content="https://perticevassly.github.io/2025/12/26/se-process-management/%E8%BD%AF%E4%BB%B6%E8%BF%87%E7%A8%8B%E7%AE%A1%E7%90%86/index.html">
 <meta property="og:site_name" content="eqsun&#39;s blog">
-<meta property="og:description" content="四种固有属性 复杂性 Complexity 一致性 Conformity 可变形 Change 不可见性 Invisibility 瀑布模型 系统需求 软件需求 分析 程序设计 编码 测试 运行 TOC 约束理论简介 系统产出由瓶颈决定 五步聚焦法  识别瓶颈 榨取瓶颈 全系统迁就瓶颈 提升瓶颈能力 瓶颈转移后, 回到1  Naur的预言 程序设计的真正产物不是代码, 而是程序员头脑中的理论 两类">
+<meta property="og:description" content="没有银弹 无论是在技术还是在管理方法上，没有任何一项单一的进展，能够单凭自身的力量，保证在十年内使生产率、可靠性和简洁性获得哪怕是一个数量级的提升。 因为其认为 根本任务是: 打造由抽象软件实体构成的复杂概念结构。 即困难的部分是规格说明（用精确、无歧义的语言描述组件的行为承诺，并刻意不谈实现。）、设计和测试这些概念上的结构，而不是对概 念进行表达。 次要任务是: 使用编程语言表达这些抽象实体，在">
 <meta property="og:locale" content="zh_CN">
-<meta property="article:published_time" content="2025-12-07T09:36:00.000Z">
-<meta property="article:modified_time" content="2026-12-08T08:35:41.722Z">
+<meta property="article:published_time" content="2025-12-26T09:36:00.000Z">
+<meta property="article:modified_time" content="2026-12-26T09:02:13.854Z">
 <meta property="article:author" content="eqsun">
 <meta property="article:tag" content="se-process-management">
 <meta name="twitter:card" content="summary_large_image">
@@ -72,7 +72,7 @@
   <script id="fluid-configs">
     var Fluid = window.Fluid || {};
     Fluid.ctx = Object.assign({}, Fluid.ctx)
-    var CONFIG = {"hostname":"example.com","root":"/","version":"1.9.9","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"expand_all":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"openkounter":{"server_url":"https://open-kounter.mintimate.cn","path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml","include_content_in_search":true};
+    var CONFIG = {"hostname":"perticevassly.github.io","root":"/","version":"1.9.9","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"expand_all":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"openkounter":{"server_url":"https://open-kounter.mintimate.cn","path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml","include_content_in_search":true};
 
     if (CONFIG.web_analytics.follow_dnt) {
       var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
@@ -314,8 +314,8 @@
     
       <span class="post-meta">
         <i class="iconfont icon-date-fill" aria-hidden="true"></i>
-        <time datetime="2025-12-07 17:36" pubdate>
-          2025年12月7日 下午
+        <time datetime="2025-12-26 17:36" pubdate>
+          2025年12月26日 下午
         </time>
       </span>
     
@@ -326,7 +326,7 @@
       <span class="post-meta mr-2">
         <i class="iconfont icon-chart"></i>
         
-          790 字
+          2.1k 字
         
       </span>
     
@@ -337,7 +337,7 @@
         
         
         
-          7 分钟
+          18 分钟
         
       </span>
     
@@ -381,14 +381,46 @@
             
               <div class="markdown-body">
                 
-                <h1 id="四种固有属性">四种固有属性</h1>
-<p>复杂性 Complexity</p>
-<p>一致性 Conformity</p>
-<p>可变形 Change</p>
-<p>不可见性 Invisibility</p>
-<h1 id="瀑布模型">瀑布模型</h1>
+                <h1 id="没有银弹">没有银弹</h1>
+<p>无论是在技术还是在管理方法上，没有任何一项单一的进展，能够单凭自身的力量，保证在十年内使生产率、可靠性和简洁性获得哪怕是一个数量级的提升。</p>
+<p>因为其认为</p>
+<p>根本任务是: 打造由抽象软件实体构成的复杂概念结构。</p>
+<p>即困难的部分是规格说明（用精确、无歧义的语言描述组件的行为承诺，并刻意不谈实现。）、设计和测试这些概念上的结构，而不是对概 念进行表达。</p>
+<p>次要任务是: 使用编程语言表达这些抽象实体，在空间和时间限制内将它们映射成机器语言。</p>
+<h2 id="根本困难与次要困难">根本困难与次要困难</h2>
+<p>根本困难</p>
+<p>复杂性 Complexity, 计算机系统的复杂性</p>
+<p>由此催生了模块化, 设计模式, 体系结构等等</p>
+<p>一致性 Conformity, 人的随心所欲</p>
+<p>由此催生了各种需求工程, 规格文档, api标准</p>
+<p>可变形 Change, 需求的变更</p>
+<p>由此催生了敏捷增量 Devops 等开发范式</p>
+<p>不可见性 Invisibility, 难以可视化, 不具有具体的空间形体</p>
+<p>由此催生了 UML, 4 + 1 体系结构视图</p>
+<p>次要困难</p>
+<p>而机器语言的繁琐, 分时之前的漫长等待, 不统一的编程环境都是次要困难</p>
+<p>银弹只能解决次要困难</p>
+<h2 id="抽象与翻译">抽象与翻译</h2>
+<p>上行即现实世界到抽象概念结构, 这一部分由人完成. 抽象本身意味着取舍, 而究竟如何取舍由人和人, 即利益相关者之间的沟通完成</p>
+<p>下行即抽象概念结构到机器语言, 这一部分也由人完成, 但有众多加速工具</p>
+<h2 id="brooks的解决方案">Brooks的解决方案</h2>
+<p>购买软件而非自行开发</p>
+<p>需求精炼和快速原型</p>
+<p>增量开发</p>
+<p>卓越的设计人员</p>
+<h1 id="约束理论">约束理论</h1>
+<h2 id="瀑布模型">瀑布模型</h2>
 <p>系统需求 软件需求 分析 程序设计 编码 测试 运行</p>
-<h1 id="toc-约束理论简介">TOC 约束理论简介</h1>
+<p>瀑布模型蕴含了假设</p>
+<ol type="1">
+<li>成本变更随着阶段陡峭上升 (Boehm 曲线成立了)</li>
+</ol>
+<p>随着 CI 和重构工具的快速发展, 目前 Boehm曲线上升的主要原因是“承诺成本”, 包括 API, 用户习惯, 合同等等</p>
+<ol start="2" type="1">
+<li><p>需求可以在早期被相对完整的获取 (业务稳定, 领域成熟)</p></li>
+<li><p>计算和集成资源昂贵稀缺, 试错不可负担</p></li>
+</ol>
+<h2 id="toc-约束理论">TOC 约束理论</h2>
 <p>系统产出由瓶颈决定</p>
 <p>五步聚焦法</p>
 <ol type="1">
@@ -398,61 +430,76 @@
 <li><p>提升瓶颈能力</p></li>
 <li><p>瓶颈转移后, 回到1</p></li>
 </ol>
-<h1 id="naur的预言">Naur的预言</h1>
-<p>程序设计的真正产物不是代码, 而是程序员头脑中的理论</p>
-<p>两类只是 knowing-that knowing-how</p>
-<p>Naur 论 programlife 三态</p>
+<h1 id="程序即理论">程序即理论</h1>
+<p>Naur 认为程序设计的真正产物不是代码, 而是程序员头脑中的理论</p>
+<p>理论是一种智识上的把握, 包括解释程序和世界的映射, 为设计辩护, 建设性地响应变更</p>
+<h2 id="两类知识">两类知识</h2>
+<p>两类知识 knowing-that knowing-how</p>
+<p>前者只可以形成文档交付的知识, 而后者则安全位于程序员脑中, 只有在具体情景下才能触发得到</p>
+<h2 id="naur-论-programlife-三态">Naur 论 programlife 三态</h2>
 <p>活着 持有其理论的团队存在, 并继续照料它</p>
 <p>死亡 团队解散, 理论无人持有 - 即使代码仍然在运行, 仍然在盈利</p>
-<p>复活 新团队与代码长期共处以重建理论</p>
-<p>三把刀具的合体</p>
+<p>复活 新团队与代码长期共处以“重建”理论 (基本就是重新发明)</p>
+<p>无理论的代码是负债, 有理论的代码才是资产.</p>
+<h2 id="三把刀具的合体">三把刀具的合体</h2>
 <p>刀具1 Brooks 困难 = 本质 + 偶然</p>
-<p>刀具2 TOC 成本结构改变 -&gt; 瓶颈迁移 -&gt; 方法论必须充足</p>
+<p>刀具2 TOC 成本结构改变 -&gt; 瓶颈迁移 -&gt; 方法论必须重组</p>
 <p>刀具3 Naur 新瓶颈的核心是理论</p>
 <h1 id="需求与需求文档">需求与需求文档</h1>
 <p>三大难题, 经典形态与prompt形态</p>
 <p>歧义</p>
 <p>隐含假设</p>
 <p>相关方冲突</p>
-<p>需求的权力被下放了?</p>
-<p>静默填充</p>
+<p>prompt 几乎没有解决上述任何问题, 开发者不会承接需求分析师的工作, AI则会使用“静默填充”加以应对</p>
+<p>需求的权力被下放了? 这是一种需求工程的“民主化”?</p>
 <h1 id="管理不可逆性和概念完整性">管理不可逆性和概念完整性</h1>
 <p>五类不可逆物</p>
-<p>数据与 schema</p>
-<p>已发布接口</p>
-<p>用户习惯</p>
-<p>组织承诺</p>
-<p>合规与审计历史</p>
-<p>上述都是系统和外部世界的耦合点</p>
-<h1 id="编码从核心活动到中间产物">编码:从核心活动到中间产物</h1>
+<ul>
+<li><p>数据与 schema</p></li>
+<li><p>已发布接口</p></li>
+<li><p>用户习惯</p></li>
+<li><p>组织承诺</p></li>
+<li><p>合规与审计历史</p></li>
+</ul>
+<p>上述都是系统和外部世界的耦合点, 这也是 Boehm 曲线后期陡峭的主要原因, 即“承诺成本”</p>
+<p>架构师正是做如此工作的人, 为整个项目划定边界, 即不可逆地图</p>
+<h1 id="新的真源">新的“真源”</h1>
 <p>真源, 指人类实际编辑, 且其他一切制品可由它重新生成的那一层</p>
-<p>可以是需求文档, prompt等等其他</p>
-<p>信任的四个来源</p>
-<p>确定性</p>
-<p>错误可复现, 可修复</p>
-<p>使用量摊薄风险</p>
-<p>正确性可形式化</p>
-<p>砌墙式信任, 信誉式信任</p>
+<p>如果删除某一层能从其他层自动构建且没有信息损失, 则其为产物而非真源</p>
+<p>铁律不要求真源固定在某一层，只要求任一时刻、对任一制品，只有一层在被编辑</p>
+<p>真源从汇编在一层层上移, 变为需求文档, 甚至prompt, 信任也逐步建立</p>
+<h2 id="信任的四个来源">信任的四个来源</h2>
+<p>确定性 同样输入必须得到同样输出</p>
+<p>错误可复现, 可修复 缺陷单调减少</p>
+<p>使用量摊薄风险 统计上能够保证低错误</p>
+<p>正确性可形式化 可解释的验证</p>
+<p>编译器是砌墙式信任, 模型则是信誉式信任</p>
+<h2 id="两种技术路线">两种技术路线</h2>
+<p>一种是信任机制建立, 真源头上移到规格层, 一种是真源头依然停留在代码, 但是代码cheap, 用验证网来兜底</p>
+<p>前者覆盖了可规格化的部分, 后者覆盖了可回滚的部分, 而不可回滚不可规格化的部分是人类工程师的遗留领土</p>
 <h1 id="测试与验证">测试与验证</h1>
 <p>测试只能证明缺陷存在, 不能证明其不存在</p>
-<p>四类缺陷的检出率实验</p>
-<p>显式逻辑错误</p>
-<p>静默填充型</p>
-<p>钻规格孔子</p>
-<p>边界条件</p>
 <p>测试从附属品转化为核心资产, 测试的地位反超了代码</p>
 <h1 id="维护与演化">维护与演化</h1>
 <p>重新生成还是修补, 三个决定变量</p>
-<p>理论还在不再</p>
-<p>不可逆的边界在哪里</p>
-<p>验证资产全不全</p>
-<p>代码命名重复等技术债正在变便宜</p>
-<p>规格债正在升级, 其中数据债最高级</p>
-<p>给人读的文档帮助人重建理论, 给模型读文档必须可执行武器一, 升为工程纪律</p>
-<h1 id="人月">人月</h1>
-<p>Goodhart定律</p>
-<p>当一个度量变成目标, 那它就不再是一个好度量</p>
-<h1 id="回到人月神话">回到人月神话</h1>
+<ol type="1">
+<li><p>理论还在不再</p></li>
+<li><p>不可逆的边界在哪里, 会不会触碰单项们的最大范围</p></li>
+<li><p>验证资产全不全, 没有验证网不能重新生成</p></li>
+</ol>
+<p>于是出现了悖论, 最想重写的系统一般都不能重写, 史山由此堆积</p>
+<h2 id="技术债">技术债</h2>
+<p>由代码本身的技术债贬值了, 规格验证的债升值了</p>
+<p>给人读的文档帮助人重建理论, 给模型读文档必须可执行, 无歧义, 升为工程纪律</p>
+<h1 id="人月神话">人月神话</h1>
+<p>缺乏合理的时间进度，是造成项目落后的最主要原因 —— 比其他所有因素加起来的影响还大</p>
+<p>所有的程序开发人员 ，都是乐观主义者。</p>
+<p>人和时间可以互换仅仅适用于, 任务可以分解给参与人员, 成员之间不需要相互交流</p>
+<p>因此对于需要交流的人物增派人手其实会消耗更多时间</p>
+<p>但是目前还有没有可靠的估算技术的出现</p>
+<p>Goodhart定律: 当一个度量变成目标, 那它就不再是一个好度量</p>
+<h1 id="scrum">Scrum</h1>
+<p>参考 se-quality-management</p>
 
                 
               </div>
@@ -499,7 +546,7 @@
   <div class="license-box my-3">
     <div class="license-title">
       <div>软件过程管理</div>
-      <div>http://example.com/2025/12/07/se-process-management/软件过程管理/</div>
+      <div>https://perticevassly.github.io/2025/12/26/se-process-management/软件过程管理/</div>
     </div>
     <div class="license-meta">
       
@@ -511,7 +558,7 @@
       
         <div class="license-meta-item license-meta-date">
           <div>发布于</div>
-          <div>2025年12月7日</div>
+          <div>2025年12月26日</div>
         </div>
       
       

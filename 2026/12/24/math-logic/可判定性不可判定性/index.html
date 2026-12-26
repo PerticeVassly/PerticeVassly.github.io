@@ -22,12 +22,12 @@
     <meta name="description" content="可判定性 我们发现一些问题的是无法解的，称之为不可判定问题 M(x) 成为可判定的, 如果其特征函数可计算 $$ C_M(x) &#x3D; \begin{cases} 1, &amp; \text{ iff } M(x) \text{成立} \\ 0, &amp; \text{ iff } M(x) \text{不成立} \end{cases} $$ 我们定义集合 Wx 为编号为 x 的图灵机可以被接受的">
 <meta property="og:type" content="article">
 <meta property="og:title" content="可判定性">
-<meta property="og:url" content="http://example.com/2026/12/24/math-logic/%E5%8F%AF%E5%88%A4%E5%AE%9A%E6%80%A7%E4%B8%8D%E5%8F%AF%E5%88%A4%E5%AE%9A%E6%80%A7/index.html">
+<meta property="og:url" content="https://perticevassly.github.io/2026/12/24/math-logic/%E5%8F%AF%E5%88%A4%E5%AE%9A%E6%80%A7%E4%B8%8D%E5%8F%AF%E5%88%A4%E5%AE%9A%E6%80%A7/index.html">
 <meta property="og:site_name" content="eqsun&#39;s blog">
 <meta property="og:description" content="可判定性 我们发现一些问题的是无法解的，称之为不可判定问题 M(x) 成为可判定的, 如果其特征函数可计算 $$ C_M(x) &#x3D; \begin{cases} 1, &amp; \text{ iff } M(x) \text{成立} \\ 0, &amp; \text{ iff } M(x) \text{不成立} \end{cases} $$ 我们定义集合 Wx 为编号为 x 的图灵机可以被接受的">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2026-12-24T03:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-24T12:30:47.092Z">
+<meta property="article:modified_time" content="2026-12-26T07:05:48.494Z">
 <meta property="article:author" content="eqsun">
 <meta property="article:tag" content="math-logic">
 <meta name="twitter:card" content="summary_large_image">
@@ -72,7 +72,7 @@
   <script id="fluid-configs">
     var Fluid = window.Fluid || {};
     Fluid.ctx = Object.assign({}, Fluid.ctx)
-    var CONFIG = {"hostname":"example.com","root":"/","version":"1.9.9","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"expand_all":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"openkounter":{"server_url":"https://open-kounter.mintimate.cn","path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml","include_content_in_search":true};
+    var CONFIG = {"hostname":"perticevassly.github.io","root":"/","version":"1.9.9","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"expand_all":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"openkounter":{"server_url":"https://open-kounter.mintimate.cn","path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml","include_content_in_search":true};
 
     if (CONFIG.web_analytics.follow_dnt) {
       var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
@@ -326,7 +326,7 @@
       <span class="post-meta mr-2">
         <i class="iconfont icon-chart"></i>
         
-          6.7k 字
+          11k 字
         
       </span>
     
@@ -337,7 +337,7 @@
         
         
         
-          57 分钟
+          88 分钟
         
       </span>
     
@@ -753,6 +753,173 @@ f(x) = \begin{cases}
 \end{cases}
 $$</span><br /></p>
 <p><span class="math inline"><em>f</em></span> 可计算且 <span class="math inline"><em>A</em> = <em>d</em><em>o</em><em>m</em>(<em>f</em>)</span></p>
+<p><strong>若 <span class="math inline"><em>A</em></span>, <span class="math inline"><em>B</em></span> 是 <span class="math inline"><em>r</em><em>e</em></span>, 则 <span class="math inline"><em>A</em> ∩ <em>B</em></span>, <span class="math inline"><em>A</em> ∪ <em>B</em></span> 都是 <span class="math inline"><em>r</em><em>e</em></span></strong></p>
+<p><span class="math inline"><em>A</em> = <em>d</em><em>o</em><em>m</em>(<em>f</em>)</span>, <span class="math inline"><em>B</em> = <em>d</em><em>o</em><em>m</em>(<em>g</em>)</span></p>
+<p><span class="math inline"><em>A</em> ∩ <em>B</em> = <em>d</em><em>o</em><em>m</em>(<em>f</em><em>g</em>)</span></p>
+<p>其中</p>
+<p><br /><span class="math display">$$
+(fg)(x) = \begin{cases}
+f(x), &amp; g(x) \downarrow \\
+\uparrow, &amp; g(x) \uparrow
+\end{cases}
+$$</span><br /></p>
+<p><span class="math inline"><em>A</em></span>, <span class="math inline"><em>B</em></span> 非空, 平凡</p>
+<p>上面已经证明了 <span class="math inline"><em>A</em></span>, <span class="math inline"><em>B</em></span> 是一个元全可计算的函数的值域</p>
+<p><span class="math inline"><em>A</em> = <em>r</em><em>a</em><em>n</em>(<em>f</em>)</span>, <span class="math inline"><em>B</em> = <em>r</em><em>a</em><em>n</em>(<em>g</em>)</span></p>
+<p><br /><span class="math display">$$
+h(x) = \begin{cases}
+h(2x) = f(x) \\
+h(2x + 1) = g(x)
+\end{cases}
+$$</span><br /></p>
+<p><strong>一个无穷集递归当且仅当其是一个递升的全可计算函数的值域, 即其可以按照递升的次序进行递归枚举</strong></p>
+<p>如果 <span class="math inline"><em>A</em></span> 递归且无穷, 则定义函数 <span class="math inline"><em>f</em></span></p>
+<p><span class="math inline"><em>f</em>(0) = <em>μ</em><em>y</em>(<em>y</em> ∈ <em>A</em>)</span></p>
+<p><span class="math inline"><em>f</em>(<em>n</em> + 1) = <em>μ</em><em>y</em>(<em>y</em> ∈ <em>A</em> ∧ <em>y</em> &gt; <em>f</em>(<em>n</em>))</span></p>
+<p>其中 <span class="math inline"><em>μ</em></span> 表示最小的自然数</p>
+<p>反过来如何 <span class="math inline"><em>A</em></span> 是一个递升的全可计算函数的值域, 则 <span class="math inline"><em>f</em>(0) &lt; <em>f</em>(1) &lt; <em>f</em>(2)...</span>, 很明显, 如果 <span class="math inline"><em>y</em> = <em>f</em>(<em>n</em>)</span> ,则 <span class="math inline"><em>n</em> &lt;  = <em>y</em></span>, 因此有</p>
+<p><span class="math inline"><em>y</em> ∈ <em>A</em> ⇔ <em>y</em> ∈ <em>r</em><em>a</em><em>n</em>(<em>f</em>) ⇔ ∃<em>n</em> &lt;  = <em>y</em>(<em>f</em>(<em>n</em>) = <em>y</em>)</span></p>
+<p><strong><span class="math inline"><em>f</em></span> 是一元函数, 求证 <span class="math inline"><em>f</em></span> 可计算当且仅当 <span class="math inline">{2<sup><em>x</em></sup>3<sup><em>f</em>(<em>x</em>)</sup> : <em>x</em> ∈ <em>d</em><em>o</em><em>m</em>(<em>f</em>)}</span> 是 <span class="math inline"><em>r</em>.<em>e</em>.</span></strong></p>
+<p>记后者为 <span class="math inline"><em>B</em></span></p>
+<p>必要性:</p>
+<p>我们定义后者对应的部分可判定的函数</p>
+<p><br /><span class="math display">$$
+g(x) = \begin{cases}
+1, &amp; x \in B \\
+\uparrow, &amp; x \not \in B
+\end{cases}
+$$</span><br /></p>
+<p>定义函数 <span class="math inline"><em>k</em>(<em>x</em>)</span>, 即首先将 <span class="math inline"><em>x</em></span> 因式分解得到 得到其为 <span class="math inline">2<sup><em>x</em></sup>3<sup><em>y</em></sup></span> 如果出现了其他素数, 则不停机. 如果没有出现其他素数且 <span class="math inline"><em>f</em>(<em>x</em>)</span> 不停机, 则不停机. 如果 <span class="math inline"><em>f</em>(<em>x</em>)</span> 停机且 <span class="math inline"><em>f</em>(<em>x</em>) = <em>y</em></span>, 则停机, 否则也不停机</p>
+<p>这个函数 <span class="math inline"><em>k</em>(<em>x</em>)</span> 是可计算的</p>
+<p><br /><span class="math display">$$
+g(x) = \begin{cases}
+1, &amp; k(x) \downarrow \\
+\uparrow, &amp; k(x) \uparrow
+\end{cases}
+$$</span><br /></p>
+<p>所以 <span class="math inline"><em>B</em></span> 也是 <span class="math inline"><em>r</em>.<em>e</em>.</span></p>
+<p>如果出现其他素数, 则返回 <span class="math inline">0</span>, 如果 <span class="math inline"><em>x</em> = <em>f</em>(<em>x</em>)</span> ( <span class="math inline"><em>f</em></span> 可计算), 则返回 <span class="math inline">1</span></p>
+<p>此特征函数也是可计算的, 因此其是 <span class="math inline"><em>r</em>.<em>e</em>.</span></p>
+<p>充分性:</p>
+<p><span class="math inline"><em>B</em> = <em>d</em><em>o</em><em>m</em>(<em>g</em>)</span></p>
+<p>我们定义这样一个函数 <span class="math inline"><em>k</em>(<em>x</em>)</span> (程序 <span class="math inline"><em>K</em></span>) 以 <span class="math inline"><em>t</em><sub><em>i</em></sub></span> 为单位时间 依次对于所有的 <span class="math inline"><em>g</em>(2<sup><em>x</em></sup>3<sup>0</sup>)</span> .. <span class="math inline"><em>g</em>(2<sup><em>x</em></sup>3<sup><em>t</em><sub><em>i</em></sub></sup>)</span> 执行固定步骤, 如果其中有任意的 <span class="math inline"><em>g</em>(<em>t</em><sub><em>i</em></sub>)</span> 停机, <span class="math inline"><em>k</em>(<em>x</em>)</span> 停机.</p>
+<p><span class="math inline"><em>g</em>(2<sup><em>x</em></sup>3<sup><em>y</em></sup>) ↓  ⇔ <em>x</em> ∈ <em>d</em><em>o</em><em>m</em>(<em>f</em>) ∧ <em>y</em> = <em>f</em>(<em>x</em>)</span></p>
+<p><br /><span class="math display">$$
+k(x) = \begin{cases}
+f(x), &amp; x \in dom(f) \\
+\uparrow, &amp; x \not \in dom(f)
+\end{cases}
+$$</span><br /></p>
+<p><span class="math inline"><em>f</em> = <em>k</em></span></p>
+<p><strong>设 <span class="math inline"><em>S</em></span> 是所有完全平方数组成的集合, 证明 <span class="math inline"><em>S</em></span> 是递归集</strong></p>
+<p>对于任意 <span class="math inline"><em>x</em></span>, 依次计算 <span class="math inline">0<sup>2</sup>, ...<em>n</em><sup>2</sup></span>, 如果 <span class="math inline"><em>i</em><sup>2</sup> = <em>x</em></span>, 则返回 <span class="math inline">1</span>, 如果 <span class="math inline"><em>i</em><sup>2</sup> &gt; <em>x</em></span> , 则返回 <span class="math inline">0</span></p>
+<p>由于 <span class="math inline"><em>x</em></span> 是有限的, 则上述计算一定停机</p>
+<h1 id="数论">数论</h1>
+<p><strong><span class="math inline"><em>A</em> ⊆  Th <em>N</em></span> 是 <span class="math inline"><em>N</em></span> 中取值为真的句子集合, 且 <span class="math inline"><em>A</em></span> 的歌德尔数集合是一个在 <span class="math inline"><em>N</em></span> 中可定义的集合, 则我们可以找到一个 <span class="math inline"><em>N</em></span> 中为真的句子 <span class="math inline"><em>σ</em></span>, 但是 <span class="math inline"><em>σ</em></span> 不能由 <span class="math inline"><em>A</em></span> 推出</strong></p>
+<p>取一个句子 <span class="math inline"><em>σ</em></span> 表示 <span class="math inline"><em>σ</em></span> 本身不是 <span class="math inline"><em>A</em></span> 的定理, 如果 <span class="math inline"><em>A</em> ⊨ <em>σ</em></span>, 那么 <span class="math inline"><em>σ</em></span> 是假的, 但是 <span class="math inline"><em>A</em></span> 是一个取值为真的句子集, 如果能够演绎推出则 <span class="math inline"><em>σ</em></span> 应该为真, 因此 <span class="math inline"><em>σ</em></span> 是取值为真的句子, 但是 <span class="math inline">$A \not \models \sigma$</span></p>
+<p><span class="math inline"><em>R</em>(<em>a</em>, <em>b</em>, <em>c</em>)</span>, <span class="math inline"><em>a</em></span> 是某个公式 <span class="math inline"><em>α</em></span> 的歌德尔数, <span class="math inline"><em>c</em></span> 是从 <span class="math inline"><em>A</em></span> 到 <span class="math inline"><em>α</em>(<em>S</em><sup><em>b</em></sup>0)</span>(即把第一个参数中的公式的第所有变量 <span class="math inline"><em>v</em><sub>1</sub></span> 替换为 <span class="math inline"><em>b̄</em></span>)的推理的歌德尔数</p>
+<p>由于歌德尔数在 <span class="math inline"><em>N</em></span> 中可定义, 因此 <span class="math inline"><em>R</em></span> 可定义为 <span class="math inline"><em>ρ</em>(<em>v</em><sub>1</sub>, <em>v</em><sub>2</sub>, <em>v</em><sub>3</sub>)</span></p>
+<p>我们可以发现如果 <span class="math inline"><em>v</em><sub>2</sub> = <em>v</em><sub>1</sub></span>, 那么 <span class="math inline"><em>ρ</em>(<em>v</em><sub>1</sub>, <em>v</em><sub>1</sub>, <em>v</em><sub>3</sub>)</span> 表示的就是 从 <span class="math inline"><em>A</em></span> 可以推理得到把 <span class="math inline"><em>v</em><sub>1</sub></span> 对应的公式的第一个变量, 替换成 <span class="math inline"><em>v</em><sub>1</sub></span>. 此推理的歌德尔数为 <span class="math inline"><em>v</em><sub>3</sub></span></p>
+<p><span class="math inline"><em>q</em></span> 为 <span class="math inline">∀<em>v</em><sub>3</sub>¬<em>ρ</em>(<em>v</em><sub>1</sub>, <em>v</em><sub>1</sub>, <em>v</em><sub>3</sub>)</span> 的歌德尔数</p>
+<p><span class="math inline"><em>ρ</em>(<em>S</em><sup><em>q</em></sup>0, <em>S</em><sup><em>q</em></sup>0, <em>v</em><sub>3</sub>)</span> 表示把 <span class="math inline"><em>q</em></span> 中的第一个变量替换为 <span class="math inline"><em>q</em></span> 本身的推理 <span class="math inline"><em>v</em><sub>3</sub></span> 存在</p>
+<p><span class="math inline"><em>σ</em></span> 为 <span class="math inline">∀<em>v</em><sub>3</sub>¬<em>ρ</em>(<em>S</em><sup><em>q</em></sup>0, <em>S</em><sup><em>q</em></sup>0, <em>v</em>3)</span></p>
+<p>我们发现如果第一个和第二个自由变量相同, 这个式子就变成了, 从 <span class="math inline"><em>A</em></span> 推论到自身, 其对应的推理的歌德尔数为 <span class="math inline"><em>v</em><sub>3</sub></span>, 这非常巧妙, 因为相当于同时修改了推理前和推理后的公式</p>
+<p><span class="math inline"><em>σ</em></span> 的意思就是不存在这样一个从 <span class="math inline"><em>A</em></span> 到 <span class="math inline"><em>σ</em></span> 的推理</p>
+<p>假设为 <span class="math inline"><em>σ</em></span> 在模型 <span class="math inline"><em>N</em></span> 中为假, 存在这个推论</p>
+<p><span class="math inline">(<em>q</em>, <em>q</em>, <em>k</em>) ∈ <em>R</em></span></p>
+<p>存在 <span class="math inline"><em>A</em> ⊢ <em>σ</em></span> 其歌德尔数为 <span class="math inline"><em>k</em></span></p>
+<p>完全由演绎得到</p>
+<p><span class="math inline"><em>σ</em> ⊢ ¬<em>ρ</em>(<em>S</em><sup><em>q</em></sup>0, <em>S</em><sup><em>q</em></sup>0, <em>S</em><sup><em>k</em></sup>0)</span></p>
+<p>$ A (S^q0, S^q0, S^k0)$</p>
+<p>可靠性定理可得</p>
+<p>$ A (S^q0, S^q0, S^k0)$</p>
+<p>即任意模型和任意的 <span class="math inline"><em>s</em></span>, 都有如果满足 <span class="math inline"><em>A</em></span>, 则一定满足后者</p>
+<p>由于 <span class="math inline"><em>A</em> ⊆ <em>T</em><em>h</em><em>N</em></span>, 后者也是一个句子</p>
+<p>我们有 <span class="math inline">⊨<sub><em>N</em></sub>¬<em>ρ</em>(<em>S</em><sup><em>q</em></sup>0, <em>S</em><sup><em>q</em></sup>0, <em>S</em><sup><em>k</em></sup>0)</span> 出现矛盾</p>
+<p>所以 <span class="math inline"><em>σ</em></span> 在 N 中为真</p>
+<p>根据其定义, <span class="math inline">$A \not \vdash \sigma$</span></p>
+<p>即标准自然数模型的全部真理是完整的，但无法通过一个有效的公理系统完整地枚举出来。</p>
+<p><strong>N 中句子的歌德尔数集 <span class="math inline">$\{#\gamma | \models_{N} \gamma\}$</span> 在 N 中是不可以定义的, 其中 <span class="math inline"><em>γ</em></span> 是在 <span class="math inline"><em>N</em></span> 中为真的句子</strong></p>
+<p>否则上面的定理取 <span class="math inline"><em>A</em> = <em>T</em><em>h</em><em>N</em></span> 即得到了矛盾, 即我们由找到了一个 <span class="math inline"><em>σ</em></span>, <span class="math inline"><em>σ</em></span> 在 <span class="math inline"><em>A</em></span> 中但是 <span class="math inline"><em>σ</em></span> 没办法由 <span class="math inline"><em>A</em></span> 推出, 这是矛盾的</p>
+<p>句子在 <span class="math inline"><em>N</em></span> 中为真的歌德尔数的集合在 <span class="math inline"><em>N</em></span> 中是不可定义的</p>
+<p>若 <span class="math inline"><em>A</em></span> 和 <span class="math inline"><em>A</em>′</span> 均为 <span class="math inline"><em>A</em><sub><em>s</em></sub></span> 的模型, 且它们有相同数量的 <span class="math inline"><em>Z</em></span> 链, 则它们同构</p>
+<p>若 <span class="math inline"><em>A</em></span> 和 <span class="math inline"><em>B</em></span> 均为 <span class="math inline"><em>A</em><sub><em>s</em></sub></span> 的不可数模型且它们具有相同的基数, 则 <span class="math inline"><em>A</em></span> 和 <span class="math inline"><em>B</em></span> 同构</p>
+<p>我们称理论T是实现量词消去的, 当且仅当对于每一个公式 <span class="math inline"><em>ϕ</em></span>, 存在一个无量词公式 <span class="math inline"><em>ψ</em></span>, 是的 <span class="math inline"><em>T</em>| = (<em>ϕ</em> → <em>ψ</em>)</span></p>
+<p>其实只要保证对于 <span class="math inline">∃(<em>α</em><sub>0</sub> ∧ ... ∧ <em>α</em><sub><em>n</em></sub>)</span>, 存在无量词公式 <span class="math inline"><em>ψ</em></span> 使得 <span class="math inline"><em>T</em> ⊨ (<em>ϕ</em> → <em>ψ</em>)</span>, 则 <span class="math inline"><em>T</em></span> 实现量词消去</p>
+<p>在 <span class="math inline"><em>N</em><sub><em>s</em></sub></span> 中实现量词消去</p>
+<p>首先对于 <span class="math inline">∃(<em>a</em> ∧ <em>b</em>)</span> 其完全等价于 <span class="math inline"><em>a</em> ∧ ∃<em>b</em></span></p>
+<p>所以我们考虑含有 <span class="math inline"><em>x</em></span> 的包含等号的 <span class="math inline"><em>S</em><sup><em>m</em></sup><em>x</em> = <em>S</em><sup><em>n</em></sup><em>u</em></span></p>
+<p>如果 <span class="math inline"><em>u</em></span> 和 <span class="math inline"><em>x</em></span> 相同, 那其实可以直接判断</p>
+<p>如果不同则</p>
+<p><span class="math inline"><em>S</em><sup><em>m</em></sup><em>x</em> = <em>t</em></span></p>
+<p>由于<span class="math inline"><em>x</em></span>是非负数, 所以其等价于 <span class="math inline">$t \not= 0 \wedge ... \wedge t \not= S^{m - 1} 0$</span></p>
+<p>对于其他 <span class="math inline"><em>S</em><sup><em>k</em></sup><em>x</em> = <em>u</em></span> 的形式, 使用 <span class="math inline"><em>S</em><sup><em>k</em> + <em>m</em></sup><em>x</em> = <em>S</em><sup><em>m</em></sup><em>u</em></span> 代替</p>
+<p>最后变成 <span class="math inline"><em>S</em><sup><em>k</em></sup><em>t</em> = <em>S</em><sup><em>m</em></sup><em>u</em></span></p>
+<h1 id="数论的子理论">数论的子理论</h1>
+<p><span class="math inline"><em>T</em><em>h</em>𝔑</span> 是一个非常强的理论, 既不可判定也不可公理化</p>
+<p>接下来研究其一个子理论, <span class="math inline"><em>C</em><em>n</em><em>A</em><sub><em>E</em></sub></span></p>
+<p>A_E 公理集合</p>
+<p><span class="math inline">$\forall x Sx \not= 0$</span></p>
+<p><span class="math inline">∀<em>x</em>∀<em>y</em>(<em>S</em><em>x</em> = <em>S</em><em>y</em> → <em>x</em> = <em>y</em>)</span></p>
+<p><span class="math inline">∀<em>x</em>∀<em>y</em>(<em>x</em> &lt; <em>S</em><em>y</em> ↔︎ <em>x</em> &lt;  = <em>y</em>)</span></p>
+<p><span class="math inline">$\forall x (x \not &lt; 0)$</span></p>
+<p><span class="math inline">∀<em>x</em>∀<em>y</em>(<em>x</em> &lt; <em>y</em> ∨ <em>x</em> = <em>y</em> ∨ <em>y</em> &lt; <em>x</em>)</span></p>
+<p><span class="math inline">∀<em>x</em><em>x</em> + 0 = <em>x</em></span></p>
+<p><span class="math inline">∀<em>x</em>∀<em>y</em><em>x</em> + <em>S</em><em>y</em> = <em>S</em>(<em>x</em> + <em>y</em>)</span></p>
+<p><span class="math inline">∀<em>x</em><em>x</em> * 0 = 0</span></p>
+<p><span class="math inline">∀<em>x</em>∀<em>y</em><em>x</em> * <em>S</em><em>y</em> = <em>x</em> * <em>y</em> + <em>x</em></span></p>
+<p><span class="math inline">∀<em>x</em><em>x</em><em>E</em>0 = <em>S</em>0</span></p>
+<p><span class="math inline">∀<em>x</em>∀<em>y</em><em>x</em><em>E</em><em>S</em><em>y</em> = <em>x</em><em>E</em><em>y</em> * <em>x</em></span></p>
+<p><strong><span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ ∀<em>x</em>(<em>x</em> &lt; <em>S</em><sup><em>k</em> + 1</sup>0 ↔︎ <em>x</em> = <em>S</em><sup>00</sup> ∨ ... ∨ <em>S</em> = <em>S</em><sup><em>k</em></sup>0)</span></strong></p>
+<p>其证明归纳即可, 在此不再赘述</p>
+<p><strong>对于任意无变元项 <span class="math inline"><em>t</em></span>, 存在唯一的自然数 <span class="math inline"><em>n</em></span>, 使得 <span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>t</em> = <em>S</em><sup><em>n</em></sup>0</span></strong></p>
+<p>从 <span class="math inline"><em>t</em></span> 的构造递归证明, 分别应用 <span class="math inline"><em>A</em><sub><em>E</em></sub></span> 集中的拆分的公理, 对于唯一性, 之前已经说明了 <span class="math inline"><em>A</em><sub><em>E</em></sub></span> 是一个子理论, 如果不唯一则不满足 <span class="math inline">𝔑</span></p>
+<p><strong>对于任意在 <span class="math inline">𝔑</span> 中为真的无量词句子 <span class="math inline"><em>t</em></span>, <span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>t</em></span></strong></p>
+<p>习题2证明todo()</p>
+<p><strong>若 <span class="math inline"><em>t</em></span> 是 <span class="math inline"><em>m</em><em>a</em><em>t</em><em>h</em><em>f</em><em>r</em><em>a</em><em>k</em><em>N</em></span> 中为真的存在句子, 则 <span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>t</em></span></strong></p>
+<p>证明依赖上面一个定理, <span class="math inline">∃<em>v</em><sub>1</sub>∃<em>v</em><sub>2</sub><em>θ</em></span> 在 <span class="math inline">𝔑</span> 中为真, 存在自然数 <span class="math inline"><em>m</em></span>, <span class="math inline"><em>n</em></span>, 使得 <span class="math inline"><em>θ</em>(<em>S</em><sup><em>m</em></sup>0, <em>S</em><sup><em>n</em></sup>0)</span> 在 <span class="math inline">𝔑</span> 中为真, 然后参考上面的定理</p>
+<h2 id="可表示关系">可表示关系</h2>
+<p>我们使用公式来定义 <span class="math inline"><em>R</em></span></p>
+<p><span class="math inline"> &lt; <em>a</em><sub>1</sub>, ..., <em>a</em><sub><em>m</em></sub> &gt;  ∈ <em>R</em> ⇔ ⊨<sub>𝔑</sub><em>ρ</em>[<em>a</em><sub>1</sub>, ..., <em>a</em><sub><em>m</em></sub>] ⇔ ⊨<sub>𝔑</sub><em>ρ</em>(<em>S</em><sup><em>a</em><sub>1</sub></sup>0, ..., <em>S</em><sup><em>a</em><sub><em>m</em></sub></sup>0)</span></p>
+<p>定义 <span class="math inline"><em>T</em></span> 是含有 <span class="math inline">0</span> 和 <span class="math inline"><em>S</em></span> 的语言中的任意一个理论, 则 <span class="math inline"><em>ρ</em></span> 在 <span class="math inline"><em>T</em></span> 中表示 <span class="math inline"><em>R</em></span> 当且仅当对于 <span class="math inline"><em>N</em></span> 中的每一个 <span class="math inline"><em>a</em><sub>1</sub>, ..., <em>a</em><sub><em>n</em></sub></span></p>
+<p><span class="math inline"> &lt; <em>a</em><sub>1</sub>, ..., <em>a</em><sub><em>m</em></sub> &gt;  ∈ <em>R</em> ⇒ <em>ρ</em>(<em>S</em><sup><em>a</em><sub>1</sub></sup>0, ..., <em>S</em><sup><em>a</em><sub><em>m</em></sub></sup>0) ∈ <em>T</em></span></p>
+<p><span class="math inline"> &lt; <em>a</em><sub>1</sub>, ..., <em>a</em><sub><em>m</em></sub> &gt;  ∉ <em>R</em> ⇒ <em>ρ</em>(<em>S</em><sup><em>a</em><sub>1</sub></sup>0, ..., <em>S</em><sup><em>a</em><sub><em>m</em></sub></sup>0) ∉ <em>T</em></span></p>
+<p>一个关系在 <span class="math inline"><em>T</em></span> 中是可表示的, 当且仅当存在一个公式, 它在 <span class="math inline"><em>T</em></span> 中表示该关系</p>
+<p>若公式 <span class="math inline"><em>ϕ</em></span> 中只有 <span class="math inline"><em>v</em><sub>1</sub>, ...<em>v</em><sub><em>m</em></sub></span> 是自由变元, 我们称 <span class="math inline"><em>ϕ</em></span> 由 <span class="math inline"><em>A</em><sub><em>E</em></sub></span> 数字确定, 当且仅当对于任意的自然数 <span class="math inline"><em>a</em><sub>1</sub>, ..., <em>a</em><sub><em>m</em></sub></span></p>
+<p><span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>ϕ</em>(<em>S</em><sub>10</sub><sup><em>a</em></sup>, ..., <em>S</em><sub><em>m</em></sub><sup><em>a</em></sup>0)</span></p>
+<p><span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ ¬<em>ϕ</em>(<em>S</em><sub>10</sub><sup><em>a</em></sup>, ..., <em>S</em><sub><em>m</em></sub><sup><em>a</em></sup>0)</span></p>
+<p><span class="math inline"><em>ρ</em></span> 在 <span class="math inline"><em>C</em><em>n</em><em>A</em><sub><em>E</em></sub></span> 中表示关系 <span class="math inline"><em>R</em></span> 当且仅当</p>
+<ol type="1">
+<li><p><span class="math inline"><em>ρ</em></span> 由 <span class="math inline"><em>A</em><sub><em>E</em></sub></span> 数字确定, 且</p></li>
+<li><p><span class="math inline"><em>ρ</em></span> 在 <span class="math inline">𝔑</span> 中定义 <span class="math inline"><em>R</em></span></p></li>
+</ol>
+<p>可表示描述的是一个关系是否可以被形式语言表示</p>
+<p>可定义描述的是一个性质可不可以被结构中的形式语言表达</p>
+<h3 id="可表示函数">可表示函数</h3>
+<p>函数表示</p>
+<p><br /><span class="math display"><em>A</em><sub><em>E</em></sub> ⊢ ∀<em>v</em><sub><em>m</em> + 1</sub>[<em>ϕ</em>(<em>S</em><sup><em>a</em><sub>1</sub></sup>0, ..., <em>S</em><sub><em>a</em><sub><em>m</em></sub></sub>0, <em>v</em><sub><em>m</em> + 1</sub>) ↔︎ <em>v</em><sub><em>m</em> + 1</sub> = <em>s</em><sup><em>f</em></sup>(<em>a</em><sub>1</sub>, ..., <em>a</em><sub><em>m</em></sub>)0]</span><br /></p>
+<p>如果 <span class="math inline"><em>ϕ</em></span> 在 <span class="math inline"><em>C</em><em>n</em><em>A</em><sub><em>E</em></sub></span> 中函数表示 <span class="math inline"><em>f</em></span>, 则其在 <span class="math inline"><em>C</em><em>n</em><em>A</em><sub><em>E</em></sub></span> 中表示 <span class="math inline"><em>f</em></span></p>
+<p><strong>设 <span class="math inline"><em>f</em></span> 是 <span class="math inline"><em>N</em></span> 上的函数, 其作为关系在 <span class="math inline"><em>C</em><em>n</em><em>A</em><sub><em>E</em></sub></span> 中是可表示的, 那么我们能够找到在 <span class="math inline"><em>C</em><em>n</em><em>A</em><sub><em>E</em></sub></span> 中函数表示f的公式 <span class="math inline"><em>ϕ</em></span></strong></p>
+<p>假设 <span class="math inline"><em>f</em></span> 是一元函数</p>
+<p><br /><span class="math display">∀<em>v</em><sub>2</sub>[<em>ϕ</em>(<em>S</em><sup><em>a</em></sup>0, <em>v</em><sub>2</sub>) ↔︎ <em>v</em><sub>2</sub> = <em>S</em><sup><em>f</em>(<em>a</em>)</sup>0]</span><br /></p>
+<p>等价于</p>
+<p><br /><span class="math display"><em>ϕ</em>(<em>S</em><sup><em>a</em></sup>0, <em>S</em><sup><em>f</em>(<em>a</em>)</sup>0)</span><br /></p>
+<p>且</p>
+<p><br /><span class="math display">∀<em>v</em><sub>2</sub>[<em>ϕ</em>(<em>S</em><sup><em>a</em></sup>0, <em>v</em><sub>2</sub>) → <em>v</em><sub>2</sub> = <em>S</em><sup><em>f</em></sup>(<em>a</em>)0]</span><br /></p>
+<p>即一个特殊情况和变量形式的一般情况</p>
+<p>若想要能够函数表示, 则对于上述两个句子都要成立</p>
+<p>公式2等价</p>
+<p><br /><span class="math display">∀<em>v</em><sub>2</sub>[<em>θ</em>(<em>S</em><sup><em>a</em></sup>0, <em>v</em><sub>2</sub>) ∧ ∀<em>z</em>(<em>z</em> &lt; <em>v</em><sub>2</sub> → ¬<em>θ</em>(<em>v</em><sub>1</sub>, <em>z</em>))]</span><br /></p>
+<p>即证明</p>
+<p><br /><span class="math display"><em>A</em><sub><em>E</em></sub> ∪ <em>θ</em>(<em>S</em><sup><em>a</em></sup>0, <em>v</em><sub>2</sub>), ∀<em>z</em>(<em>z</em> &lt; <em>v</em><sub>2</sub> → ¬<em>θ</em>(<em>S</em><sup><em>a</em></sup>0, <em>z</em>)) ⊢ <em>v</em><sub>2</sub> = <em>S</em><sup><em>f</em></sup>(<em>a</em>)0</span><br /></p>
+<p>即 <span class="math inline">$\Gamma \vdash v_2 \not &lt; S^{f(a)} 0$</span> 和 <span class="math inline">$\Gamma \vdash v_2 \not &gt; S^{f(a)} 0$</span></p>
+<p><span class="math inline"><em>Γ</em></span> 中已经有 <span class="math inline"><em>S</em><sup><em>f</em>(<em>a</em>)</sup>0 &lt; <em>v</em><sub>2</sub> → ¬<em>θ</em>(<em>S</em><sup><em>a</em></sup>0, <em>S</em><sup><em>f</em>(<em>a</em>)</sup>0)</span></p>
+<p><span class="math inline"><em>θ</em>(<em>S</em><sup><em>a</em></sup>0, <em>S</em><sup><em>f</em>(<em>a</em>)</sup>0)</span> 又是已知的</p>
+<p><br /><span class="math display"><em>v</em><sub>2</sub> &lt; <em>S</em><sup><em>f</em>(<em>a</em>)0</sup> ↔︎ <em>v</em><sub>2</sub> = <em>S</em><sup>0</sup>9∨,...,  ∨ <em>v</em><sub>2</sub> = <em>S</em><sup><em>f</em>(<em>a</em>) − 1</sup>0</span><br /></p>
+<p><br /><span class="math display">¬<em>θ</em>(<em>S</em><sup><em>a</em></sup>0, <em>S</em><sup><em>b</em></sup>0), <em>b</em> = 0, ..., <em>f</em>(<em>a</em>) − 1</span><br /></p>
+<p>可以得到</p>
+<p><br /><span class="math display"><em>v</em><sub>2</sub> &lt; <em>S</em><sup><em>f</em></sup>(<em>a</em>)0 → ¬<em>θ</em>(<em>S</em><sup><em>a</em></sup>0, <em>v</em><sub>2</sub>)</span><br /></p>
+<h3 id="编目">编目</h3>
 
                 
               </div>
@@ -799,7 +966,7 @@ $$</span><br /></p>
   <div class="license-box my-3">
     <div class="license-title">
       <div>可判定性</div>
-      <div>http://example.com/2026/12/24/math-logic/可判定性不可判定性/</div>
+      <div>https://perticevassly.github.io/2026/12/24/math-logic/可判定性不可判定性/</div>
     </div>
     <div class="license-meta">
       

@@ -22,7 +22,7 @@
     <meta name="description" content="java和cpp不同，cpp会默认调用拷贝构造函数，完成深拷贝，只有当你需要手动优化去除深拷贝的时候才会重写拷贝构造函数，而java则不同，java的数组是引用类型，所以直接赋值是浅拷贝，如果需要深拷贝，需要手动实现。 一种比较方便的数据深拷贝方法是 1this.nowGrid &#x3D; Arrays.stream(grid).map(int[]::clone).toArray(int[][]::new">
 <meta property="og:type" content="article">
 <meta property="og:title" content="java数组深拷贝">
-<meta property="og:url" content="http://example.com/2025/03/17/java/Java%E6%95%B0%E7%BB%84%E6%B7%B1%E6%8B%B7%E8%B4%9D/index.html">
+<meta property="og:url" content="https://perticevassly.github.io/2025/03/17/java/Java%E6%95%B0%E7%BB%84%E6%B7%B1%E6%8B%B7%E8%B4%9D/index.html">
 <meta property="og:site_name" content="eqsun&#39;s blog">
 <meta property="og:description" content="java和cpp不同，cpp会默认调用拷贝构造函数，完成深拷贝，只有当你需要手动优化去除深拷贝的时候才会重写拷贝构造函数，而java则不同，java的数组是引用类型，所以直接赋值是浅拷贝，如果需要深拷贝，需要手动实现。 一种比较方便的数据深拷贝方法是 1this.nowGrid &#x3D; Arrays.stream(grid).map(int[]::clone).toArray(int[][]::new">
 <meta property="og:locale" content="zh_CN">
@@ -72,7 +72,7 @@
   <script id="fluid-configs">
     var Fluid = window.Fluid || {};
     Fluid.ctx = Object.assign({}, Fluid.ctx)
-    var CONFIG = {"hostname":"example.com","root":"/","version":"1.9.9","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"expand_all":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"openkounter":{"server_url":"https://open-kounter.mintimate.cn","path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml","include_content_in_search":true};
+    var CONFIG = {"hostname":"perticevassly.github.io","root":"/","version":"1.9.9","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"expand_all":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"openkounter":{"server_url":"https://open-kounter.mintimate.cn","path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml","include_content_in_search":true};
 
     if (CONFIG.web_analytics.follow_dnt) {
       var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
@@ -432,7 +432,7 @@
   <div class="license-box my-3">
     <div class="license-title">
       <div>java数组深拷贝</div>
-      <div>http://example.com/2025/03/17/java/Java数组深拷贝/</div>
+      <div>https://perticevassly.github.io/2025/03/17/java/Java数组深拷贝/</div>
     </div>
     <div class="license-meta">
       
