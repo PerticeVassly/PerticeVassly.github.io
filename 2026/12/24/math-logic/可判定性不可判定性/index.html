@@ -27,7 +27,7 @@
 <meta property="og:description" content="可判定性 我们发现一些问题的是无法解的，称之为不可判定问题 M(x) 成为可判定的, 如果其特征函数可计算 $$ C_M(x) &#x3D; \begin{cases} 1, &amp; \text{ iff } M(x) \text{成立} \\ 0, &amp; \text{ iff } M(x) \text{不成立} \end{cases} $$ 我们定义集合 Wx 为编号为 x 的图灵机可以被接受的">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2026-12-24T03:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-26T07:05:48.494Z">
+<meta property="article:modified_time" content="2026-12-27T08:35:36.469Z">
 <meta property="article:author" content="eqsun">
 <meta property="article:tag" content="math-logic">
 <meta name="twitter:card" content="summary_large_image">
@@ -839,26 +839,50 @@ $$</span><br /></p>
 <p>所以 <span class="math inline"><em>σ</em></span> 在 N 中为真</p>
 <p>根据其定义, <span class="math inline">$A \not \vdash \sigma$</span></p>
 <p>即标准自然数模型的全部真理是完整的，但无法通过一个有效的公理系统完整地枚举出来。</p>
-<p><strong>N 中句子的歌德尔数集 <span class="math inline">$\{#\gamma | \models_{N} \gamma\}$</span> 在 N 中是不可以定义的, 其中 <span class="math inline"><em>γ</em></span> 是在 <span class="math inline"><em>N</em></span> 中为真的句子</strong></p>
+<p><strong>N 中句子的歌德尔数集 <span class="math inline">{#<em>γ</em>|⊨<sub><em>N</em></sub><em>γ</em>}</span> 在 N 中是不可以定义的, 其中 <span class="math inline"><em>γ</em></span> 是在 <span class="math inline"><em>N</em></span> 中为真的句子</strong></p>
 <p>否则上面的定理取 <span class="math inline"><em>A</em> = <em>T</em><em>h</em><em>N</em></span> 即得到了矛盾, 即我们由找到了一个 <span class="math inline"><em>σ</em></span>, <span class="math inline"><em>σ</em></span> 在 <span class="math inline"><em>A</em></span> 中但是 <span class="math inline"><em>σ</em></span> 没办法由 <span class="math inline"><em>A</em></span> 推出, 这是矛盾的</p>
-<p>句子在 <span class="math inline"><em>N</em></span> 中为真的歌德尔数的集合在 <span class="math inline"><em>N</em></span> 中是不可定义的</p>
-<p>若 <span class="math inline"><em>A</em></span> 和 <span class="math inline"><em>A</em>′</span> 均为 <span class="math inline"><em>A</em><sub><em>s</em></sub></span> 的模型, 且它们有相同数量的 <span class="math inline"><em>Z</em></span> 链, 则它们同构</p>
-<p>若 <span class="math inline"><em>A</em></span> 和 <span class="math inline"><em>B</em></span> 均为 <span class="math inline"><em>A</em><sub><em>s</em></sub></span> 的不可数模型且它们具有相同的基数, 则 <span class="math inline"><em>A</em></span> 和 <span class="math inline"><em>B</em></span> 同构</p>
-<p>我们称理论T是实现量词消去的, 当且仅当对于每一个公式 <span class="math inline"><em>ϕ</em></span>, 存在一个无量词公式 <span class="math inline"><em>ψ</em></span>, 是的 <span class="math inline"><em>T</em>| = (<em>ϕ</em> → <em>ψ</em>)</span></p>
-<p>其实只要保证对于 <span class="math inline">∃(<em>α</em><sub>0</sub> ∧ ... ∧ <em>α</em><sub><em>n</em></sub>)</span>, 存在无量词公式 <span class="math inline"><em>ψ</em></span> 使得 <span class="math inline"><em>T</em> ⊨ (<em>ϕ</em> → <em>ψ</em>)</span>, 则 <span class="math inline"><em>T</em></span> 实现量词消去</p>
-<p>在 <span class="math inline"><em>N</em><sub><em>s</em></sub></span> 中实现量词消去</p>
-<p>首先对于 <span class="math inline">∃(<em>a</em> ∧ <em>b</em>)</span> 其完全等价于 <span class="math inline"><em>a</em> ∧ ∃<em>b</em></span></p>
-<p>所以我们考虑含有 <span class="math inline"><em>x</em></span> 的包含等号的 <span class="math inline"><em>S</em><sup><em>m</em></sup><em>x</em> = <em>S</em><sup><em>n</em></sup><em>u</em></span></p>
-<p>如果 <span class="math inline"><em>u</em></span> 和 <span class="math inline"><em>x</em></span> 相同, 那其实可以直接判断</p>
-<p>如果不同则</p>
-<p><span class="math inline"><em>S</em><sup><em>m</em></sup><em>x</em> = <em>t</em></span></p>
-<p>由于<span class="math inline"><em>x</em></span>是非负数, 所以其等价于 <span class="math inline">$t \not= 0 \wedge ... \wedge t \not= S^{m - 1} 0$</span></p>
-<p>对于其他 <span class="math inline"><em>S</em><sup><em>k</em></sup><em>x</em> = <em>u</em></span> 的形式, 使用 <span class="math inline"><em>S</em><sup><em>k</em> + <em>m</em></sup><em>x</em> = <em>S</em><sup><em>m</em></sup><em>u</em></span> 代替</p>
-<p>最后变成 <span class="math inline"><em>S</em><sup><em>k</em></sup><em>t</em> = <em>S</em><sup><em>m</em></sup><em>u</em></span></p>
-<h1 id="数论的子理论">数论的子理论</h1>
+<p><strong>对角线构造法</strong></p>
+<p><span class="math inline">⟨<em>a</em>, <em>b</em>⟩ ⇔ <em>a</em></span> 是公式 <span class="math inline"><em>α</em>(<em>v</em><sub>1</sub>)</span> 的歌德尔数, 且 <span class="math inline">⊨<sub><em>N</em></sub><em>α</em><em>S</em><sup><em>b</em></sup></span></p>
+<p><span class="math inline"><em>P</em><sub><em>a</em></sub> = <em>b</em>|⟨<em>a</em>, <em>b</em>⟩ ∈ <em>P</em></span></p>
+<p><span class="math inline"><em>P</em><sub><em>a</em></sub> = <em>b</em>|⊨<sub><em>N</em></sub> = <em>α</em>(<em>b̄</em>)</span></p>
+<p>每一个能够在 <span class="math inline"><em>N</em></span> 中定义的自然数集合，都可以表示为某个 <span class="math inline"><em>P</em><sub><em>a</em></sub></span>, 因为可定义即可以通过公式 <span class="math inline"><em>ϕ</em></span> (当然这里也包含了对应的翻译) 的真假与否表示某个元素是否在集合中中</p>
+<p><span class="math inline"><em>H</em> = {<em>b</em>|⟨<em>b</em>, <em>b</em>⟩ ∉ <em>P</em>}</span></p>
+<p>那么 <span class="math inline"><em>H</em></span> 不在任意的 <span class="math inline"><em>P</em><sub><em>i</em></sub></span> 中, 这里显然的</p>
+<p>因此 <span class="math inline"><em>H</em></span> 不能定义</p>
+<!-- ## 有后继的自然数
+
+
+
+
+若 $A$ 和 $A'$ 均为 $A_s$ 的模型, 且它们有相同数量的 $Z$ 链, 则它们同构
+
+若 $A$ 和 $B$ 均为 $A_s$ 的不可数模型且它们具有相同的基数, 则 $A$ 和 $B$ 同构
+
+我们称理论T是实现量词消去的, 当且仅当对于每一个公式 $\phi$, 存在一个无量词公式 $\psi$, 是的 $T |= (\phi \rightarrow \psi)$
+
+其实只要保证对于 $\exists (\alpha_0 \wedge ... \wedge \alpha_n )$, 存在无量词公式 $\psi$ 使得 $T \models (\phi \rightarrow \psi)$, 则 $T$ 实现量词消去
+
+在 $N_s$ 中实现量词消去
+
+首先对于 $\exists(a \wedge b)$ 其完全等价于 $a \wedge \exists b$
+
+所以我们考虑含有 $x$ 的包含等号的 $S^m x = S^n u$
+
+如果 $u$ 和 $x$ 相同, 那其实可以直接判断
+
+如果不同则
+
+$S^m x = t$
+
+由于$x$是非负数, 所以其等价于 $t \not= 0 \wedge ... \wedge t \not= S^{m - 1} 0$
+
+对于其他 $S^kx = u$ 的形式, 使用 $S^{k+m}x =S^m u$ 代替
+
+最后变成 $S^kt = S^mu$ -->
+<h2 id="数论的子理论">数论的子理论</h2>
 <p><span class="math inline"><em>T</em><em>h</em>𝔑</span> 是一个非常强的理论, 既不可判定也不可公理化</p>
 <p>接下来研究其一个子理论, <span class="math inline"><em>C</em><em>n</em><em>A</em><sub><em>E</em></sub></span></p>
-<p>A_E 公理集合</p>
+<p><span class="math inline"><em>A</em><sub><em>E</em></sub></span> 公理集合</p>
 <p><span class="math inline">$\forall x Sx \not= 0$</span></p>
 <p><span class="math inline">∀<em>x</em>∀<em>y</em>(<em>S</em><em>x</em> = <em>S</em><em>y</em> → <em>x</em> = <em>y</em>)</span></p>
 <p><span class="math inline">∀<em>x</em>∀<em>y</em>(<em>x</em> &lt; <em>S</em><em>y</em> ↔︎ <em>x</em> &lt;  = <em>y</em>)</span></p>
@@ -870,9 +894,16 @@ $$</span><br /></p>
 <p><span class="math inline">∀<em>x</em>∀<em>y</em><em>x</em> * <em>S</em><em>y</em> = <em>x</em> * <em>y</em> + <em>x</em></span></p>
 <p><span class="math inline">∀<em>x</em><em>x</em><em>E</em>0 = <em>S</em>0</span></p>
 <p><span class="math inline">∀<em>x</em>∀<em>y</em><em>x</em><em>E</em><em>S</em><em>y</em> = <em>x</em><em>E</em><em>y</em> * <em>x</em></span></p>
+<p><strong><span class="math inline">$A_E \vdash \forall x x \not &lt; 0$</span></strong> (L2)</p>
 <p><strong><span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ ∀<em>x</em>(<em>x</em> &lt; <em>S</em><sup><em>k</em> + 1</sup>0 ↔︎ <em>x</em> = <em>S</em><sup>00</sup> ∨ ... ∨ <em>S</em> = <em>S</em><sup><em>k</em></sup>0)</span></strong></p>
-<p>其证明归纳即可, 在此不再赘述</p>
+<p>其证明归纳即可 L1</p>
+<p><span class="math inline"><em>R</em>(0)</span> 情况 <span class="math inline"><em>x</em> &lt; <em>S</em>0 ↔︎ <em>x</em> &lt; 0 ∨ <em>x</em> = 0</span></p>
+<p>L2 可得 <span class="math inline"><em>x</em> &lt; 0 = <em>f</em><em>a</em><em>l</em><em>s</em><em>e</em></span> 即 <span class="math inline"><em>R</em>(0)</span> 成立</p>
+<p><span class="math inline"><em>R</em>(<em>n</em>) : <em>x</em> &lt; <em>S</em><sup><em>n</em> + 1</sup>0 ↔︎ <em>x</em> = 0 ∨ <em>x</em> = <em>S</em>0 ∨ ...<em>x</em> = <em>S</em><sup><em>n</em></sup>0</span></p>
+<p>我们已经有 <span class="math inline"><em>R</em>(<em>n</em> − 1)</span> 成立, 即 <span class="math inline"><em>x</em> = 0 ∨ <em>x</em> = <em>S</em>0 ∨ ...<em>x</em> = <em>S</em><sup><em>n</em> − 1</sup></span> 等价于 <span class="math inline"><em>x</em> &lt; <em>S</em><sup><em>n</em></sup></span></p>
+<p>我们已经有 <span class="math inline"><em>R</em>(<em>n</em> − 1)</span> 成立, 即 <span class="math inline"><em>x</em> = 0 ∨ <em>x</em> = <em>S</em>0 ∨ ...<em>x</em> = <em>S</em><sup><em>n</em> − 1</sup> ∨ <em>x</em> = <em>S</em><sup><em>n</em></sup></span> 等价于 <span class="math inline"><em>x</em> &lt; <em>S</em><sup><em>n</em></sup> ∨ <em>x</em> = <em>S</em><sup><em>n</em></sup></span> 这个就是 L1</p>
 <p><strong>对于任意无变元项 <span class="math inline"><em>t</em></span>, 存在唯一的自然数 <span class="math inline"><em>n</em></span>, 使得 <span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>t</em> = <em>S</em><sup><em>n</em></sup>0</span></strong></p>
+<p>L1</p>
 <p>从 <span class="math inline"><em>t</em></span> 的构造递归证明, 分别应用 <span class="math inline"><em>A</em><sub><em>E</em></sub></span> 集中的拆分的公理, 对于唯一性, 之前已经说明了 <span class="math inline"><em>A</em><sub><em>E</em></sub></span> 是一个子理论, 如果不唯一则不满足 <span class="math inline">𝔑</span></p>
 <p><strong>对于任意在 <span class="math inline">𝔑</span> 中为真的无量词句子 <span class="math inline"><em>t</em></span>, <span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>t</em></span></strong></p>
 <p>习题2证明todo()</p>
