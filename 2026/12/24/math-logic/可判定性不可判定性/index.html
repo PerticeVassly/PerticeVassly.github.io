@@ -27,7 +27,7 @@
 <meta property="og:description" content="可判定性 我们发现一些问题的是无法解的，称之为不可判定问题 M(x) 成为可判定的, 如果其特征函数可计算 $$ C_M(x) &#x3D; \begin{cases} 1, &amp; \text{ iff } M(x) \text{成立} \\ 0, &amp; \text{ iff } M(x) \text{不成立} \end{cases} $$ 我们定义集合 Wx 为编号为 x 的图灵机可以被接受的">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2026-12-24T03:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-27T08:35:36.469Z">
+<meta property="article:modified_time" content="2026-12-30T07:44:24.504Z">
 <meta property="article:author" content="eqsun">
 <meta property="article:tag" content="math-logic">
 <meta name="twitter:card" content="summary_large_image">
@@ -326,7 +326,7 @@
       <span class="post-meta mr-2">
         <i class="iconfont icon-chart"></i>
         
-          11k 字
+          12k 字
         
       </span>
     
@@ -337,7 +337,7 @@
         
         
         
-          88 分钟
+          104 分钟
         
       </span>
     
@@ -883,13 +883,13 @@ $S^m x = t$
 <p><span class="math inline"><em>T</em><em>h</em>𝔑</span> 是一个非常强的理论, 既不可判定也不可公理化</p>
 <p>接下来研究其一个子理论, <span class="math inline"><em>C</em><em>n</em><em>A</em><sub><em>E</em></sub></span></p>
 <p><span class="math inline"><em>A</em><sub><em>E</em></sub></span> 公理集合</p>
-<p><span class="math inline">$\forall x Sx \not= 0$</span></p>
-<p><span class="math inline">∀<em>x</em>∀<em>y</em>(<em>S</em><em>x</em> = <em>S</em><em>y</em> → <em>x</em> = <em>y</em>)</span></p>
+<p><span class="math inline">$\forall x Sx \not= 0$</span> (<span class="math inline"><em>S</em><sub>1</sub></span>)</p>
+<p><span class="math inline">∀<em>x</em>∀<em>y</em>(<em>S</em><em>x</em> = <em>S</em><em>y</em> → <em>x</em> = <em>y</em>)</span> (<span class="math inline"><em>S</em><sub>2</sub></span>)</p>
 <p><span class="math inline">∀<em>x</em>∀<em>y</em>(<em>x</em> &lt; <em>S</em><em>y</em> ↔︎ <em>x</em> &lt;  = <em>y</em>)</span></p>
 <p><span class="math inline">$\forall x (x \not &lt; 0)$</span></p>
 <p><span class="math inline">∀<em>x</em>∀<em>y</em>(<em>x</em> &lt; <em>y</em> ∨ <em>x</em> = <em>y</em> ∨ <em>y</em> &lt; <em>x</em>)</span></p>
-<p><span class="math inline">∀<em>x</em><em>x</em> + 0 = <em>x</em></span></p>
-<p><span class="math inline">∀<em>x</em>∀<em>y</em><em>x</em> + <em>S</em><em>y</em> = <em>S</em>(<em>x</em> + <em>y</em>)</span></p>
+<p><span class="math inline">∀<em>x</em><em>x</em> + 0 = <em>x</em></span> (<span class="math inline"><em>A</em><sub>1</sub></span>)</p>
+<p><span class="math inline">∀<em>x</em>∀<em>y</em><em>x</em> + <em>S</em><em>y</em> = <em>S</em>(<em>x</em> + <em>y</em>)</span> (<span class="math inline"><em>A</em><sub>2</sub></span>)</p>
 <p><span class="math inline">∀<em>x</em><em>x</em> * 0 = 0</span></p>
 <p><span class="math inline">∀<em>x</em>∀<em>y</em><em>x</em> * <em>S</em><em>y</em> = <em>x</em> * <em>y</em> + <em>x</em></span></p>
 <p><span class="math inline">∀<em>x</em><em>x</em><em>E</em>0 = <em>S</em>0</span></p>
@@ -902,54 +902,113 @@ $S^m x = t$
 <p><span class="math inline"><em>R</em>(<em>n</em>) : <em>x</em> &lt; <em>S</em><sup><em>n</em> + 1</sup>0 ↔︎ <em>x</em> = 0 ∨ <em>x</em> = <em>S</em>0 ∨ ...<em>x</em> = <em>S</em><sup><em>n</em></sup>0</span></p>
 <p>我们已经有 <span class="math inline"><em>R</em>(<em>n</em> − 1)</span> 成立, 即 <span class="math inline"><em>x</em> = 0 ∨ <em>x</em> = <em>S</em>0 ∨ ...<em>x</em> = <em>S</em><sup><em>n</em> − 1</sup></span> 等价于 <span class="math inline"><em>x</em> &lt; <em>S</em><sup><em>n</em></sup></span></p>
 <p>我们已经有 <span class="math inline"><em>R</em>(<em>n</em> − 1)</span> 成立, 即 <span class="math inline"><em>x</em> = 0 ∨ <em>x</em> = <em>S</em>0 ∨ ...<em>x</em> = <em>S</em><sup><em>n</em> − 1</sup> ∨ <em>x</em> = <em>S</em><sup><em>n</em></sup></span> 等价于 <span class="math inline"><em>x</em> &lt; <em>S</em><sup><em>n</em></sup> ∨ <em>x</em> = <em>S</em><sup><em>n</em></sup></span> 这个就是 L1</p>
-<p><strong>对于任意无变元项 <span class="math inline"><em>t</em></span>, 存在唯一的自然数 <span class="math inline"><em>n</em></span>, 使得 <span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>t</em> = <em>S</em><sup><em>n</em></sup>0</span></strong></p>
-<p>L1</p>
-<p>从 <span class="math inline"><em>t</em></span> 的构造递归证明, 分别应用 <span class="math inline"><em>A</em><sub><em>E</em></sub></span> 集中的拆分的公理, 对于唯一性, 之前已经说明了 <span class="math inline"><em>A</em><sub><em>E</em></sub></span> 是一个子理论, 如果不唯一则不满足 <span class="math inline">𝔑</span></p>
-<p><strong>对于任意在 <span class="math inline">𝔑</span> 中为真的无量词句子 <span class="math inline"><em>t</em></span>, <span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>t</em></span></strong></p>
-<p>习题2证明todo()</p>
-<p><strong>若 <span class="math inline"><em>t</em></span> 是 <span class="math inline"><em>m</em><em>a</em><em>t</em><em>h</em><em>f</em><em>r</em><em>a</em><em>k</em><em>N</em></span> 中为真的存在句子, 则 <span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>t</em></span></strong></p>
+<p><strong>对于任意无变元项, 存在唯一的自然数 <span class="math inline"><em>n</em></span>, 使得 <span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>t</em> = <em>S</em><sup><em>n</em></sup>0</span></strong></p>
+<p>首先唯一性是必然的, 应为如果存在另外一个 <span class="math inline"><em>m</em></span>, 则有 <span class="math inline"><em>S</em><sup><em>m</em></sup>0 = <em>S</em><sup><em>n</em></sup>0</span> <span class="math inline"><em>S</em><sup><em>m</em></sup>0 = <em>S</em><sup><em>m</em></sup><em>S</em><sup><em>n</em> − <em>m</em></sup>0(<em>n</em> &gt; <em>m</em>)</span> 即有 <span class="math inline">0 = <em>S</em><sup><em>n</em> − <em>m</em></sup>0</span> 此可以由 <span class="math inline"><em>S</em><sub>2</sub></span> 得到 这与 <span class="math inline"><em>S</em><sub>1</sub></span> 冲突</p>
+<p>接下来证明存在性, 对 <span class="math inline"><em>t</em></span> 进行归纳, 如果 <span class="math inline"><em>t</em> = 0</span>, 则显然存在, 如果 <span class="math inline"><em>t</em></span> 为 <span class="math inline"><em>S</em><em>u</em></span>, 则我们根据归纳假设可以可以得到 <span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>u</em> = <em>S</em><sup><em>m</em></sup>0</span>, 则 <span class="math inline"><em>t</em> = <em>S</em><sup><em>m</em> + 1</sup>0</span></p>
+<p><span class="math inline"><em>t</em> = <em>u</em><sub>1</sub> + <em>u</em><sub>2</sub></span>, 我们依然可以利用归纳假设, 反复运用 <span class="math inline"><em>A</em><sub>2</sub></span> <span class="math inline"><em>n</em></span> 次, 最后用一次 <span class="math inline"><em>A</em><sub>1</sub></span> 即可得到 <span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>S</em><sup><em>m</em> + <em>n</em></sup>0</span></p>
+<p>我们可以认为 <span class="math inline"><em>A</em><sub><em>E</em></sub></span> 这样的公理集能够完全诠释当前语言 <span class="math inline"><em>L</em></span> 下的任意一个 <span class="math inline"><em>t</em></span>, 即最终将其转化为一种 <span class="math inline"><em>S</em><sup><em>n</em></sup>0</span> 的形式, 且这种形式的语言一定是满足 <span class="math inline"><em>N</em></span> 这个模型的</p>
+<p><strong>对于任意在 <span class="math inline"><em>N</em></span> 中为真的无量词句子 <span class="math inline"><em>τ</em></span>, <span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>τ</em></span></strong></p>
+<p>习题2</p>
+<p>原子公式的定义有 <span class="math inline"><em>τ</em></span> 只有两种形式 <span class="math inline"><em>t</em> &lt; <em>u</em></span> <span class="math inline"><em>t</em> = <em>u</em></span></p>
+<p>已知 <span class="math inline">⊨<sub><em>N</em></sub><em>t</em> = <em>u</em></span></p>
+<p>首先由上面的证明我们一定可以得到 <span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>t</em> = <em>S</em><sup><em>m</em></sup>0</span>, <span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>u</em> = <em>S</em><sup><em>n</em></sup>0</span></p>
+<p><span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>t</em> = <em>u</em> ⇔ <em>A</em><sub><em>E</em></sub> ⊢ <em>S</em><sup><em>m</em></sup>0 = <em>S</em><sup><em>n</em></sup></span></p>
+<p>可靠性定理可得到 <span class="math inline"><em>A</em><sub><em>E</em></sub> ⊨ <em>t</em> = <em>S</em><sup><em>m</em></sup>0</span>, 即任意满足 <span class="math inline"><em>A</em><sub><em>E</em></sub></span> 的模型下 <span class="math inline"><em>S</em><sup><em>m</em></sup>0</span> 都为真, 则 <span class="math inline">⊨<sub><em>N</em></sub><em>t</em> = <em>S</em><sup><em>m</em></sup>0</span></p>
+<p>因此我们得到 <span class="math inline">⊨<sub><em>N</em></sub><em>S</em><sup><em>m</em></sup> = <em>S</em><sup><em>n</em></sup></span>, 此时 <span class="math inline"><em>n</em> = <em>m</em></span></p>
+<p>我们一定有 <span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>S</em><sup><em>m</em></sup> = <em>S</em><sup><em>n</em></sup></span> (右边是恒真式 <span class="math inline"><em>A</em> = <em>A</em></span>)</p>
+<p><span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>t</em> = <em>u</em></span></p>
+<p>其他情况不再一一赘述.</p>
+<p><strong>若 <span class="math inline"><em>t</em></span> 是 <span class="math inline">𝔑</span> 中为真的存在句子, 则 <span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>t</em></span></strong></p>
 <p>证明依赖上面一个定理, <span class="math inline">∃<em>v</em><sub>1</sub>∃<em>v</em><sub>2</sub><em>θ</em></span> 在 <span class="math inline">𝔑</span> 中为真, 存在自然数 <span class="math inline"><em>m</em></span>, <span class="math inline"><em>n</em></span>, 使得 <span class="math inline"><em>θ</em>(<em>S</em><sup><em>m</em></sup>0, <em>S</em><sup><em>n</em></sup>0)</span> 在 <span class="math inline">𝔑</span> 中为真, 然后参考上面的定理</p>
+<p>但是真的全称公式不在 <span class="math inline"><em>C</em><em>n</em><em>A</em><sub><em>E</em></sub></span> 中(todo() 这个暂时没有证明)</p>
 <h2 id="可表示关系">可表示关系</h2>
-<p>我们使用公式来定义 <span class="math inline"><em>R</em></span></p>
+<p>我们使用公式+模型来<strong>定义</strong> 关系 <span class="math inline"><em>R</em></span></p>
 <p><span class="math inline"> &lt; <em>a</em><sub>1</sub>, ..., <em>a</em><sub><em>m</em></sub> &gt;  ∈ <em>R</em> ⇔ ⊨<sub>𝔑</sub><em>ρ</em>[<em>a</em><sub>1</sub>, ..., <em>a</em><sub><em>m</em></sub>] ⇔ ⊨<sub>𝔑</sub><em>ρ</em>(<em>S</em><sup><em>a</em><sub>1</sub></sup>0, ..., <em>S</em><sup><em>a</em><sub><em>m</em></sub></sup>0)</span></p>
+<p>一个关系在模型 <span class="math inline"><em>M</em></span> 中是可定义的, 当且仅当存在一个公式, 满足上式</p>
+<p>我们使用公式+理论来<strong>表示</strong> 关系 <span class="math inline"><em>R</em></span></p>
 <p>定义 <span class="math inline"><em>T</em></span> 是含有 <span class="math inline">0</span> 和 <span class="math inline"><em>S</em></span> 的语言中的任意一个理论, 则 <span class="math inline"><em>ρ</em></span> 在 <span class="math inline"><em>T</em></span> 中表示 <span class="math inline"><em>R</em></span> 当且仅当对于 <span class="math inline"><em>N</em></span> 中的每一个 <span class="math inline"><em>a</em><sub>1</sub>, ..., <em>a</em><sub><em>n</em></sub></span></p>
 <p><span class="math inline"> &lt; <em>a</em><sub>1</sub>, ..., <em>a</em><sub><em>m</em></sub> &gt;  ∈ <em>R</em> ⇒ <em>ρ</em>(<em>S</em><sup><em>a</em><sub>1</sub></sup>0, ..., <em>S</em><sup><em>a</em><sub><em>m</em></sub></sup>0) ∈ <em>T</em></span></p>
 <p><span class="math inline"> &lt; <em>a</em><sub>1</sub>, ..., <em>a</em><sub><em>m</em></sub> &gt;  ∉ <em>R</em> ⇒ <em>ρ</em>(<em>S</em><sup><em>a</em><sub>1</sub></sup>0, ..., <em>S</em><sup><em>a</em><sub><em>m</em></sub></sup>0) ∉ <em>T</em></span></p>
-<p>一个关系在 <span class="math inline"><em>T</em></span> 中是可表示的, 当且仅当存在一个公式, 它在 <span class="math inline"><em>T</em></span> 中表示该关系</p>
-<p>若公式 <span class="math inline"><em>ϕ</em></span> 中只有 <span class="math inline"><em>v</em><sub>1</sub>, ...<em>v</em><sub><em>m</em></sub></span> 是自由变元, 我们称 <span class="math inline"><em>ϕ</em></span> 由 <span class="math inline"><em>A</em><sub><em>E</em></sub></span> 数字确定, 当且仅当对于任意的自然数 <span class="math inline"><em>a</em><sub>1</sub>, ..., <em>a</em><sub><em>m</em></sub></span></p>
-<p><span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>ϕ</em>(<em>S</em><sub>10</sub><sup><em>a</em></sup>, ..., <em>S</em><sub><em>m</em></sub><sup><em>a</em></sup>0)</span></p>
-<p><span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ ¬<em>ϕ</em>(<em>S</em><sub>10</sub><sup><em>a</em></sup>, ..., <em>S</em><sub><em>m</em></sub><sup><em>a</em></sup>0)</span></p>
-<p><span class="math inline"><em>ρ</em></span> 在 <span class="math inline"><em>C</em><em>n</em><em>A</em><sub><em>E</em></sub></span> 中表示关系 <span class="math inline"><em>R</em></span> 当且仅当</p>
-<ol type="1">
-<li><p><span class="math inline"><em>ρ</em></span> 由 <span class="math inline"><em>A</em><sub><em>E</em></sub></span> 数字确定, 且</p></li>
-<li><p><span class="math inline"><em>ρ</em></span> 在 <span class="math inline">𝔑</span> 中定义 <span class="math inline"><em>R</em></span></p></li>
-</ol>
-<p>可表示描述的是一个关系是否可以被形式语言表示</p>
-<p>可定义描述的是一个性质可不可以被结构中的形式语言表达</p>
-<h3 id="可表示函数">可表示函数</h3>
-<p>函数表示</p>
+<p>一个关系在理论 <span class="math inline"><em>T</em></span> 中是可表示的, 当且仅当存在一个公式, 满足上式</p>
+<p>即一个用的模型中公式是否为真来判断, 一个用的是理论能够推导模型来判断的</p>
+<p><strong>若公式 <span class="math inline"><em>ϕ</em></span> 中只有 <span class="math inline"><em>v</em><sub>1</sub>, ...<em>v</em><sub><em>m</em></sub></span> 是自由变元, 我们称 <span class="math inline"><em>ϕ</em></span> 由 <span class="math inline"><em>A</em><sub><em>E</em></sub></span> 数字确定, 当且仅当对于任意的自然数 <span class="math inline"><em>a</em><sub>1</sub>, ..., <em>a</em><sub><em>m</em></sub></span></strong></p>
+<p><strong><span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>ϕ</em>(<em>S</em><sub>10</sub><sup><em>a</em></sup>, ..., <em>S</em><sub><em>m</em></sub><sup><em>a</em></sup>0)</span></strong></p>
+<p><strong><span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ ¬<em>ϕ</em>(<em>S</em><sub>10</sub><sup><em>a</em></sup>, ..., <em>S</em><sub><em>m</em></sub><sup><em>a</em></sup>0)</span></strong></p>
+<p><strong><span class="math inline"><em>ρ</em></span> 在 <span class="math inline"><em>C</em><em>n</em><em>A</em><sub><em>E</em></sub></span> 中表示关系 <span class="math inline"><em>R</em></span> 当且仅当</strong></p>
+<p><strong>1. <span class="math inline"><em>ρ</em></span> 由 <span class="math inline"><em>A</em><sub><em>E</em></sub></span> 数字确定, 且</strong></p>
+<p><strong>2. <span class="math inline"><em>ρ</em></span> 在 <span class="math inline">𝔑</span> 中定义 <span class="math inline"><em>R</em></span></strong></p>
+<p>必要性: (2) 是显然的, 因为对于任意的 <span class="math inline"> &lt; <em>a</em><sub>1</sub>, ..<em>a</em><sub><em>n</em></sub>&gt;</span> 其要么在 <span class="math inline"><em>R</em></span> 中要么不在, 符合 <span class="math inline"><em>A</em><sub><em>E</em></sub></span> 数字确定的定义. 由于在 <span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>τ</em></span>, 一定有 <span class="math inline">$\modesl_N \tau$</span>, 所以 (2) 也成立</p>
+<p>充分性: (2) 成立说明 对于任意的 <span class="math inline"> &lt; <em>a</em><sub>1</sub>, ..<em>a</em><sub><em>n</em></sub> &gt;  ∈ <em>R</em></span></p>
+<p>有 <span class="math inline">⊨<sub><em>N</em></sub><em>ρ</em></span> 我们虽然不能得到 <span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>ρ</em></span>, 但是我们可以得到 <span class="math inline">$A_E \not \vdash \neg \rho$</span> 因为我们不能有 <span class="math inline">⊨<sub><em>N</em></sub>¬<em>ρ</em></span> 否则就和可定义出现矛盾 (其实这里我们用到了 <span class="math inline">$\models \neg \phi = \not \models \phi$</span>)</p>
+<p>则我们一定有 <span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>ρ</em></span>(数字确定的定义), 此时我们一定有其能偶在 <span class="math inline"><em>C</em><em>n</em><em>A</em><sub><em>E</em></sub></span> 中表示 <span class="math inline"><em>R</em></span></p>
+<p><span class="math inline"> ∉ <em>R</em></span> 的情况类似</p>
+<h2 id="按数字确定的公式">按数字确定的公式</h2>
+<p><strong>对于 <span class="math inline"><em>C</em><em>n</em><em>A</em><sub><em>E</em></sub></span> 中可表示的关系, 我们可以在 <span class="math inline"><em>N</em></span> 中找到定义该关系的公式并且其可以由 <span class="math inline"><em>A</em><sub><em>E</em></sub></span> 数字确定</strong></p>
+<p><strong>(a) 任意的原子公式是由 <span class="math inline"><em>A</em><sub><em>E</em></sub></span> 数字确定的</strong></p>
+<p>我们之前已经得到任意为真的无量词公式 <span class="math inline"><em>τ</em></span> 只要其在 <span class="math inline"><em>N</em></span> 中为真, 则一定有 <span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>τ</em></span> 由于对于一个公式, 其在模型中要么为真, 要么为假, 即 <span class="math inline"> ⊨ <em>τ</em> ∨  ⊨ ¬<em>τ</em></span>, 所以 <span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ ¬<em>τ</em></span></p>
+<p><strong>(b) 如果 <span class="math inline"><em>ϕ</em></span>, <span class="math inline"><em>ψ</em></span> 由 <span class="math inline"><em>A</em><sub><em>E</em></sub></span> 数字确定, 则 <span class="math inline">¬<em>ϕ</em></span>, <span class="math inline"><em>ϕ</em> → <em>ψ</em></span> 也由 <span class="math inline"><em>A</em><sub><em>E</em></sub></span> 数字确定</strong></p>
+<p><span class="math inline">¬</span> 的情况很显然</p>
+<p>又是数字确定又是可定义关系的公式, 所以其是 <span class="math inline"><em>C</em><em>n</em><em>A</em><sub><em>E</em></sub></span> 可表示的</p>
+<p>即其为真等价与 <span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>ϕ</em></span>, 此时在演绎中使用推出即可</p>
+<p><strong>(c) 如果 <span class="math inline"><em>ϕ</em></span> 由 <span class="math inline"><em>A</em><sub><em>E</em></sub></span> 数字确定, 则以下公式也由 <span class="math inline"><em>A</em><sub><em>E</em></sub></span> 数字确定</strong></p>
+<p><strong><span class="math inline">∀<em>x</em>(<em>x</em> &lt; <em>y</em> → <em>ϕ</em>)</span></strong></p>
+<p><strong><span class="math inline">∃<em>x</em>(<em>x</em> &lt; <em>y</em> ∧ <em>ϕ</em>)</span></strong></p>
+<p>考虑公式</p>
+<p><span class="math inline">∃(<em>x</em> &lt; <em>y</em> ∧ <em>ϕ</em>(<em>x</em>, <em>y</em>, <em>z</em>))</span></p>
+<p>其中 <span class="math inline"><em>z</em></span> 可以理解为其余变元的缩略</p>
+<p>我们证明</p>
+<p><span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ ∃<em>x</em>(<em>x</em> &lt; <em>S</em><sup><em>a</em></sup>0 ∧ <em>ϕ</em>(<em>x</em>, <em>S</em><sup><em>a</em></sup>0, <em>S</em><sup><em>b</em></sup>0))</span></p>
+<p>或者</p>
+<p><span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ ¬∃<em>x</em>(<em>x</em> &lt; <em>S</em><sup><em>a</em></sup>0 ∧ <em>ϕ</em>(<em>x</em>, <em>S</em><sup><em>a</em></sup>0, <em>S</em><sup><em>b</em></sup>0))</span></p>
+<p>我们可以得到 <span class="math inline">∃<em>x</em>(<em>x</em> &lt; <em>S</em><sup><em>a</em></sup>0 ∧ <em>ϕ</em>(<em>x</em>, <em>S</em><sup><em>a</em></sup>0, <em>S</em><sup><em>b</em></sup>0))</span> 在 <span class="math inline"><em>N</em></span> 中要么为真, 要么为假</p>
+<p>如果其为真, 则 <span class="math inline"><em>ϕ</em>(<em>S</em><sup><em>c</em></sup>0, <em>S</em><sup><em>a</em></sup>0, <em>S</em><sup><em>b</em></sup>0)</span> 在 <span class="math inline"><em>N</em></span> 中为真, 则一定有 <span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>ϕ</em>(<em>S</em><sup><em>c</em></sup>0, <em>S</em><sup><em>a</em></sup>0, <em>S</em><sup><em>b</em></sup>0)</span> (对于任意为真的无量词(存在量词)句子, <span class="math inline"><em>A</em><sub><em>E</em></sub></span> 可以推出)</p>
+<p>同时还有 <span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>S</em><sup><em>c</em></sup>0 &lt; <em>S</em><sup><em>a</em></sup>0</span></p>
+<p><span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ ∃<em>x</em>(<em>x</em> &lt; <em>S</em><sup><em>a</em></sup>0 ∧ <em>ϕ</em>(<em>x</em>, <em>S</em><sup><em>a</em></sup>0, <em>S</em><sup><em>b</em></sup>0))</span></p>
+<p>如果其为假的, 对于每一个比 <span class="math inline"><em>a</em></span> 小的 <span class="math inline"><em>c</em><sub><em>i</em></sub></span></p>
+<p><span class="math inline">¬<em>ϕ</em>(<em>S</em><sup><em>c</em><sub><em>i</em></sub></sup>0, <em>S</em><sup><em>a</em></sup>0, <em>S</em><sup><em>b</em></sup>0)</span> 为真</p>
+<p><span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ ¬<em>ϕ</em>(<em>S</em><sup><em>c</em><sub><em>i</em></sub></sup>0, <em>S</em><sup><em>a</em></sup>0, <em>S</em><sup><em>b</em></sup>0)</span></p>
+<p>同时我们还有, 对于任意的 <span class="math inline"><em>c</em><sub><em>i</em></sub></span></p>
+<p><span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>S</em><sup><em>c</em><sub><em>i</em></sub></sup>0 &lt; <em>S</em><sup><em>a</em></sup>0</span></p>
+<p>我们可以得到</p>
+<p><span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ ∀<em>x</em>(<em>x</em> &lt; <em>S</em><sup><em>a</em></sup>0 → <em>x</em> = 0 ∨ ...<em>x</em> = <em>S</em><sup><em>a</em> − 1</sup>0)</span></p>
+<p><span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ ∀<em>x</em>(<em>x</em> &lt; <em>S</em><sup><em>a</em></sup>0 → ¬<em>ϕ</em>(<em>x</em>, <em>S</em><sup><em>a</em></sup>0, <em>S</em><sup><em>b</em></sup>0)</span></p>
+<p>即 <span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ ¬∃<em>x</em>(<em>x</em> &lt; <em>S</em><sup><em>a</em></sup>0 ∧ <em>ϕ</em>(<em>x</em>, <em>S</em><sup><em>a</em></sup>0, <em>S</em><sup><em>b</em></sup>0))</span></p>
+<p><span class="math inline">$S0 &lt; v \wedge \forall x(x &lt; v \rightarrow \forall y(y &lt; v \rightarrow x \dot y \not= v))$</span></p>
+<p>表示素数, 这个是 <span class="math inline"><em>A</em><sub><em>E</em></sub></span> 数字确定的</p>
+<h2 id="可表示函数">可表示函数</h2>
+<p><strong>即把一个 <span class="math inline"><em>f</em> : <em>N</em><sup><em>m</em></sup> → <em>N</em></span> 对应到 <span class="math inline"><em>ϕ</em></span> 中的 <span class="math inline"><em>m</em> + 1</span> 个变元 <span class="math inline">(<em>v</em><sub>1</sub>, ...<em>v</em><sub><em>m</em> + 1</sub>)</span></strong></p>
+<p><strong><span class="math inline"><em>ϕ</em></span> 在 <span class="math inline"><em>C</em><em>n</em><em>A</em><sub><em>E</em></sub></span> 中函数表示 <span class="math inline"><em>f</em></span>, 当且仅当对于任意的 <span class="math inline"><em>m</em></span> 元组 <span class="math inline">(<em>a</em><sub>1</sub>, ..., <em>a</em><sub><em>m</em></sub>)</span></strong></p>
 <p><br /><span class="math display"><em>A</em><sub><em>E</em></sub> ⊢ ∀<em>v</em><sub><em>m</em> + 1</sub>[<em>ϕ</em>(<em>S</em><sup><em>a</em><sub>1</sub></sup>0, ..., <em>S</em><sub><em>a</em><sub><em>m</em></sub></sub>0, <em>v</em><sub><em>m</em> + 1</sub>) ↔︎ <em>v</em><sub><em>m</em> + 1</sub> = <em>s</em><sup><em>f</em></sup>(<em>a</em><sub>1</sub>, ..., <em>a</em><sub><em>m</em></sub>)0]</span><br /></p>
-<p>如果 <span class="math inline"><em>ϕ</em></span> 在 <span class="math inline"><em>C</em><em>n</em><em>A</em><sub><em>E</em></sub></span> 中函数表示 <span class="math inline"><em>f</em></span>, 则其在 <span class="math inline"><em>C</em><em>n</em><em>A</em><sub><em>E</em></sub></span> 中表示 <span class="math inline"><em>f</em></span></p>
+<p><strong>如果 <span class="math inline"><em>ϕ</em></span> 在 <span class="math inline"><em>C</em><em>n</em><em>A</em><sub><em>E</em></sub></span> 中函数表示 <span class="math inline"><em>f</em></span>, 则其在 <span class="math inline"><em>C</em><em>n</em><em>A</em><sub><em>E</em></sub></span> 中表示 <span class="math inline"><em>f</em></span></strong></p>
+<p>根据定义我们有, 对于任意的 <span class="math inline"><em>b</em></span></p>
+<p><span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>ϕ</em>(<em>S</em><sup><em>a</em></sup>0, <em>S</em><sup><em>b</em></sup>0) ↔︎ <em>S</em><sup><em>b</em></sup>0 = <em>S</em><sup><em>f</em>(<em>a</em>)</sup>0</span></p>
+<p>即若 <span class="math inline">(<em>a</em>, <em>b</em>) ∈ <em>f</em></span>, 则 <span class="math inline"><em>A</em><sub><em>E</em></sub> ⊢ <em>ϕ</em>(<em>S</em><sup><em>a</em></sup>, <em>S</em><sup><em>b</em></sup>)</span></p>
+<p>即若 <span class="math inline">(<em>a</em>, <em>b</em>) ∉ <em>f</em></span>, 则 <span class="math inline">$S^b0 \not= S^{f(a)}0$</span>, 此时 <span class="math inline">$A_E \not \vdash \phi(S^a, S^b)$</span></p>
 <p><strong>设 <span class="math inline"><em>f</em></span> 是 <span class="math inline"><em>N</em></span> 上的函数, 其作为关系在 <span class="math inline"><em>C</em><em>n</em><em>A</em><sub><em>E</em></sub></span> 中是可表示的, 那么我们能够找到在 <span class="math inline"><em>C</em><em>n</em><em>A</em><sub><em>E</em></sub></span> 中函数表示f的公式 <span class="math inline"><em>ϕ</em></span></strong></p>
 <p>假设 <span class="math inline"><em>f</em></span> 是一元函数</p>
 <p><br /><span class="math display">∀<em>v</em><sub>2</sub>[<em>ϕ</em>(<em>S</em><sup><em>a</em></sup>0, <em>v</em><sub>2</sub>) ↔︎ <em>v</em><sub>2</sub> = <em>S</em><sup><em>f</em>(<em>a</em>)</sup>0]</span><br /></p>
-<p>等价于</p>
+<p>这是我们最终要得到的函数表示 <span class="math inline"><em>f</em></span> 的式子, 其等价于</p>
 <p><br /><span class="math display"><em>ϕ</em>(<em>S</em><sup><em>a</em></sup>0, <em>S</em><sup><em>f</em>(<em>a</em>)</sup>0)</span><br /></p>
 <p>且</p>
 <p><br /><span class="math display">∀<em>v</em><sub>2</sub>[<em>ϕ</em>(<em>S</em><sup><em>a</em></sup>0, <em>v</em><sub>2</sub>) → <em>v</em><sub>2</sub> = <em>S</em><sup><em>f</em></sup>(<em>a</em>)0]</span><br /></p>
-<p>即一个特殊情况和变量形式的一般情况</p>
-<p>若想要能够函数表示, 则对于上述两个句子都要成立</p>
-<p>公式2等价</p>
+<p>(这里证明可以自行证明一下, 是对的)</p>
+<p>即我们只要证明构造出来的 <span class="math inline"><em>ϕ</em></span> 使得上述两个式子是 <span class="math inline"><em>A</em><sub><em>E</em></sub></span> 的定理即可</p>
+<p>以 <span class="math inline"><em>θ</em></span> 表示 <span class="math inline"><em>f</em></span></p>
+<p><span class="math inline"><em>ϕ</em> = <em>θ</em>(<em>v</em><sub>1</sub>, <em>v</em><sub>2</sub>) ∧ ∀<em>z</em>(<em>z</em> &lt; <em>v</em><sub>2</sub> → ¬<em>θ</em>(<em>v</em><sub>1</sub>, <em>z</em>))</span></p>
+<p><span class="math inline"><em>θ</em></span> 是 <span class="math inline"><em>f</em></span> 的表示的时候 <span class="math inline"><em>ϕ</em></span> 公式一定是 <span class="math inline"><em>A</em><sub><em>E</em></sub></span> 的推理</p>
 <p><br /><span class="math display">∀<em>v</em><sub>2</sub>[<em>θ</em>(<em>S</em><sup><em>a</em></sup>0, <em>v</em><sub>2</sub>) ∧ ∀<em>z</em>(<em>z</em> &lt; <em>v</em><sub>2</sub> → ¬<em>θ</em>(<em>v</em><sub>1</sub>, <em>z</em>))]</span><br /></p>
-<p>即证明</p>
+<p>即证明此公式是 <span class="math inline"><em>A</em><sub><em>E</em></sub></span> 的公理</p>
 <p><br /><span class="math display"><em>A</em><sub><em>E</em></sub> ∪ <em>θ</em>(<em>S</em><sup><em>a</em></sup>0, <em>v</em><sub>2</sub>), ∀<em>z</em>(<em>z</em> &lt; <em>v</em><sub>2</sub> → ¬<em>θ</em>(<em>S</em><sup><em>a</em></sup>0, <em>z</em>)) ⊢ <em>v</em><sub>2</sub> = <em>S</em><sup><em>f</em></sup>(<em>a</em>)0</span><br /></p>
 <p>即 <span class="math inline">$\Gamma \vdash v_2 \not &lt; S^{f(a)} 0$</span> 和 <span class="math inline">$\Gamma \vdash v_2 \not &gt; S^{f(a)} 0$</span></p>
-<p><span class="math inline"><em>Γ</em></span> 中已经有 <span class="math inline"><em>S</em><sup><em>f</em>(<em>a</em>)</sup>0 &lt; <em>v</em><sub>2</sub> → ¬<em>θ</em>(<em>S</em><sup><em>a</em></sup>0, <em>S</em><sup><em>f</em>(<em>a</em>)</sup>0)</span></p>
-<p><span class="math inline"><em>θ</em>(<em>S</em><sup><em>a</em></sup>0, <em>S</em><sup><em>f</em>(<em>a</em>)</sup>0)</span> 又是已知的</p>
-<p><br /><span class="math display"><em>v</em><sub>2</sub> &lt; <em>S</em><sup><em>f</em>(<em>a</em>)0</sup> ↔︎ <em>v</em><sub>2</sub> = <em>S</em><sup>0</sup>9∨,...,  ∨ <em>v</em><sub>2</sub> = <em>S</em><sup><em>f</em>(<em>a</em>) − 1</sup>0</span><br /></p>
+<p>如果 <span class="math inline"><em>v</em><sub>2</sub> &gt; <em>S</em><sup><em>f</em></sup>(<em>a</em>)</span></p>
+<p><span class="math inline"><em>Γ</em></span> 中有 <span class="math inline"><em>S</em><sup><em>f</em>(<em>a</em>)</sup>0 &lt; <em>v</em><sub>2</sub> → ¬<em>θ</em>(<em>S</em><sup><em>a</em></sup>0, <em>S</em><sup><em>f</em>(<em>a</em>)</sup>0)</span></p>
+<p><span class="math inline"><em>θ</em>(<em>S</em><sup><em>a</em></sup>0, <em>S</em><sup><em>f</em>(<em>a</em>)</sup>0)</span> 又是已知的出现矛盾</p>
+<p>如果 <span class="math inline"><em>v</em><sub>2</sub> &lt; <em>S</em><sup><em>f</em></sup>(<em>a</em>)</span></p>
+<p><br /><span class="math display"><em>v</em><sub>2</sub> &lt; <em>S</em><sup><em>f</em>(<em>a</em>)0</sup> ↔︎ <em>v</em><sub>2</sub> = 0∨,...,  ∨ <em>v</em><sub>2</sub> = <em>S</em><sup><em>f</em>(<em>a</em>) − 1</sup>0</span><br /></p>
+<p>我们又有</p>
 <p><br /><span class="math display">¬<em>θ</em>(<em>S</em><sup><em>a</em></sup>0, <em>S</em><sup><em>b</em></sup>0), <em>b</em> = 0, ..., <em>f</em>(<em>a</em>) − 1</span><br /></p>
-<p>可以得到</p>
-<p><br /><span class="math display"><em>v</em><sub>2</sub> &lt; <em>S</em><sup><em>f</em></sup>(<em>a</em>)0 → ¬<em>θ</em>(<em>S</em><sup><em>a</em></sup>0, <em>v</em><sub>2</sub>)</span><br /></p>
+<p>可以得到 <span class="math inline">¬<em>θ</em>(<em>S</em><sup><em>a</em></sup>0, <em>S</em><sup><em>f</em>(<em>a</em>)</sup>0)</span> 再次矛盾</p>
+<p>得证</p>
 <h3 id="编目">编目</h3>
 
                 
